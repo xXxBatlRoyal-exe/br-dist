@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-10-18.1838",
+    "packVersion":  "2026-11-16.1821",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -1481,8 +1481,8 @@
                   },
                   {
                       "path":  "config/iris.properties",
-                      "sha1":  "f454d965edb60f9aa1a3565db71773b14fd4a6ea",
-                      "size":  296,
+                      "sha1":  "ad77ddff894d659ee7d40eb9f53a1d3601a7e887",
+                      "size":  295,
                       "mode":  "update"
                   },
                   {
@@ -1523,8 +1523,8 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "a321a52e76d456d11bc0647642340e902557d46a",
-                      "size":  194,
+                      "sha1":  "09045c6d7da125478e1a555d30922a2cdc821360",
+                      "size":  193,
                       "mode":  "update"
                   },
                   {
@@ -2537,8 +2537,8 @@
                   },
                   {
                       "path":  "config/fabric/indigo-renderer.properties",
-                      "sha1":  "7cd18a93147d33bb1ba4ffd7603c357b9e5fe76e",
-                      "size":  291,
+                      "sha1":  "3aff8a667299bc095835b06cf7778a0c9df27c20",
+                      "size":  290,
                       "mode":  "update"
                   },
                   {
@@ -2591,8 +2591,8 @@
                   },
                   {
                       "path":  "config/fancymenu/customization/br_title_screen.txt",
-                      "sha1":  "020de1946cc24c52a25e24339d410c841e13743b",
-                      "size":  3084,
+                      "sha1":  "bb7e413ff71bb3e1b54d0d94af93fdeb7d3c7790",
+                      "size":  3070,
                       "mode":  "update"
                   },
                   {
@@ -3143,8 +3143,8 @@
                   },
                   {
                       "path":  "config/spark/activity.json",
-                      "sha1":  "f355a04ee3b663ee6bec2b3c664b4b826dc5cebd",
-                      "size":  2054,
+                      "sha1":  "fde13179d485f5aae29ce1f1991dc80180e15d34",
+                      "size":  374,
                       "mode":  "update"
                   },
                   {
@@ -3251,8 +3251,8 @@
                   },
                   {
                       "path":  "config/starterkit/kits/Default.txt",
-                      "sha1":  "a4b87c3765af16dcc17059cd3017d8fdc9bfd4ea",
-                      "size":  577,
+                      "sha1":  "8f4124170dfed108a904de040b15905fc8681bae",
+                      "size":  1927,
                       "mode":  "update"
                   },
                   {
@@ -11585,7 +11585,7 @@
                   },
                   {
                       "path":  "config/xaero/minimap/client.cfg",
-                      "sha1":  "af8c2903c149907e8a855d28b4f8f5229b9eeb00",
+                      "sha1":  "883ed6df06d9fa5f13f3cadddac55d7d9ae39c15",
                       "size":  237,
                       "mode":  "update"
                   },
@@ -11633,7 +11633,7 @@
                   },
                   {
                       "path":  "config/xaero/world-map/client.cfg",
-                      "sha1":  "59ac9fbff4714869fa7108cf739f8b802a50e7e3",
+                      "sha1":  "20d9dd1d0c166432f0cc2f47aab4c2ec7ce881f0",
                       "size":  523,
                       "mode":  "update"
                   },
@@ -11693,9 +11693,9 @@
                   },
                   {
                       "path":  "options.txt",
-                      "sha1":  "4eac5ad889d6069dbaa48ca7683db433f01d27aa",
-                      "size":  10343,
-                      "mode":  "once"
+                      "sha1":  "e3495f013bf1b3b6ffd634ccf39c3ebba9880b57",
+                      "size":  10424,
+                      "mode":  "update"
                   }
               ],
     "archives":  [
