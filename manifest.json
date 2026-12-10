@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-11-16.1829",
+    "packVersion":  "2026-12-10.1926",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -154,8 +154,8 @@
                   },
                   {
                       "path":  "mods/br_spellbook_table-1.4.0.jar",
-                      "sha1":  "ee606a1b91eeef48c329a10fff09d95b6157df88",
-                      "size":  8265,
+                      "sha1":  "ca4b4c999de6295681aabb76ab1768e3eb8a40ce",
+                      "size":  8203,
                       "mode":  "sync"
                   },
                   {
@@ -360,6 +360,12 @@
                       "path":  "mods/EPC-2.2.1-1.21.1-fabric.jar",
                       "sha1":  "dd50fa03ca27f6ae2d9cb56ccf22f49a97a1272f",
                       "size":  224276,
+                      "mode":  "sync"
+                  },
+                  {
+                      "path":  "mods/EquipmentCompare-1.21.1-fabric-1.3.13.jar",
+                      "sha1":  "6ee435ae006c6f33783d334a01e229457c2aba66",
+                      "size":  38804,
                       "mode":  "sync"
                   },
                   {
@@ -663,6 +669,12 @@
                       "mode":  "sync"
                   },
                   {
+                      "path":  "mods/muchmoredungeons-fabric-1.21.1-2.0.1.jar",
+                      "sha1":  "4550a81e8eec56d27041bc9ee0c506afa38e365a",
+                      "size":  587065,
+                      "mode":  "sync"
+                  },
+                  {
                       "path":  "mods/MutantMonsters-v21.1.1-1.21.1-Fabric.jar",
                       "sha1":  "ea07a218e3c5a7e342505d33ca19d896ba5afd53",
                       "size":  1318293,
@@ -771,12 +783,6 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/puffish_skills-0.19.0-1.21-fabric.jar",
-                      "sha1":  "443261758f7bcfacb67a2cbe96d9609cb7ac0b1d",
-                      "size":  640880,
-                      "mode":  "sync"
-                  },
-                  {
                       "path":  "mods/puzzle-fabric-2.3.0+1.21.1.jar",
                       "sha1":  "6e098581076a312c608f00912e57ed95cb42b51e",
                       "size":  144462,
@@ -846,12 +852,6 @@
                       "path":  "mods/shield_api-fabric-2.2.0.jar",
                       "sha1":  "27b5d2bfbc424b201bae0ecd61266382fe219f98",
                       "size":  45105,
-                      "mode":  "sync"
-                  },
-                  {
-                      "path":  "mods/skill_tree-fabric-1.6.0+1.21.1.jar",
-                      "sha1":  "744916d4617b9ce9e34e1890d02fc32306bdd0d2",
-                      "size":  2989713,
                       "mode":  "sync"
                   },
                   {
@@ -1373,7 +1373,7 @@
                   },
                   {
                       "path":  "config/enchant_limiter.json",
-                      "sha1":  "2ea182362589863df7bd52c169e38310832dcf60",
+                      "sha1":  "cde30ac08f27c508282eb3fecc3b49b68d45c621",
                       "size":  267,
                       "mode":  "update"
                   },
@@ -1481,7 +1481,7 @@
                   },
                   {
                       "path":  "config/iris.properties",
-                      "sha1":  "93b2b2911859b30e7846d905c564d7d3adcfe1d4",
+                      "sha1":  "eb4435e18328e4427e0a0558757f43bd38972d23",
                       "size":  295,
                       "mode":  "update"
                   },
@@ -1523,7 +1523,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "cd3f187dcf31160a6180f23cb974c8d441ad6b87",
+                      "sha1":  "691ef97bad6ed95d45bfb8e653c94a4b316e5723",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -1591,6 +1591,12 @@
                       "path":  "config/MouseTweaks.cfg",
                       "sha1":  "651b3e4db2d430dc1da3566b2984b264061a6794",
                       "size":  135,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/muchmoredungeons.json",
+                      "sha1":  "7268541732d46fd824074ec011413f0448ebd779",
+                      "size":  759,
                       "mode":  "update"
                   },
                   {
@@ -2326,6 +2332,18 @@
                       "mode":  "update"
                   },
                   {
+                      "path":  "config/cristellib/mr_abusimbel/structure_placement_config.json5",
+                      "sha1":  "3553afddf4274053b45994c7b34ae5883ceb4e05",
+                      "size":  116,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/cristellib/mr_abusimbel/structure_toggle_config.json5",
+                      "sha1":  "8c7ba231026dd39f2eaf849f49b67a96d17cfe7a",
+                      "size":  87,
+                      "mode":  "update"
+                  },
+                  {
                       "path":  "config/cristellib/mr_dungeons_andtaverns/structure_placement_config.json5",
                       "sha1":  "35e19273bebc267f1145cfc5b2d316a29bcc5b93",
                       "size":  2703,
@@ -2422,6 +2440,18 @@
                       "mode":  "update"
                   },
                   {
+                      "path":  "config/cristellib/mr_petra/structure_placement_config.json5",
+                      "sha1":  "93fa0fcbf2f3c383592d801174dcd186d3ee0432",
+                      "size":  112,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/cristellib/mr_petra/structure_toggle_config.json5",
+                      "sha1":  "bc9692947230ff73ffa8842e6755e0c6aa16e7aa",
+                      "size":  79,
+                      "mode":  "update"
+                  },
+                  {
                       "path":  "config/cristellib/mr_towers_ofthewildmoddedextratowers/structure_placement_config.json5",
                       "sha1":  "79db92507300e5a30dded9b0843033d0469d3ac2",
                       "size":  1848,
@@ -2431,6 +2461,18 @@
                       "path":  "config/cristellib/mr_towers_ofthewildmoddedextratowers/structure_toggle_config.json5",
                       "sha1":  "b052ffe787773d39eead23cfec0457155fd202c1",
                       "size":  961,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/cristellib/muchmoredungeons/structure_placement_config.json5",
+                      "sha1":  "ab34bc7094e6f46a95ae7e68d56c0b955630a914",
+                      "size":  853,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/cristellib/muchmoredungeons/structure_toggle_config.json5",
+                      "sha1":  "978e1422e4e59588563683df71163455b68f008d",
+                      "size":  571,
                       "mode":  "update"
                   },
                   {
@@ -2537,7 +2579,7 @@
                   },
                   {
                       "path":  "config/fabric/indigo-renderer.properties",
-                      "sha1":  "56d510bbf91e60d1965047608f1d479271817922",
+                      "sha1":  "66de5122d32dc6b1f01b36577c49024aeb328b91",
                       "size":  290,
                       "mode":  "update"
                   },
@@ -2687,8 +2729,8 @@
                   },
                   {
                       "path":  "config/jei/ingredient-list-mod-sort-order.ini",
-                      "sha1":  "77a56f2a8597ee5543ade70d1336be37c2e456cc",
-                      "size":  638,
+                      "sha1":  "ccaee91c72043afd8b5752c73fe7cf529ca57abf",
+                      "size":  613,
                       "mode":  "update"
                   },
                   {
@@ -2759,8 +2801,8 @@
                   },
                   {
                       "path":  "config/jei/world/server/Minecraft Server (localhost)/lookupHistory.json",
-                      "sha1":  "bcb91a449afa4172c5418b51cfa316078b4657a3",
-                      "size":  1281,
+                      "sha1":  "bde69230ddd80c4f7bdc6c0e9ba7ccfc21ff1343",
+                      "size":  2233,
                       "mode":  "update"
                   },
                   {
@@ -11501,8 +11543,8 @@
                   },
                   {
                       "path":  "config/waila/waila_plugins.json5",
-                      "sha1":  "ef7a627794f4fb107e3d12cc0be996e955c99b03",
-                      "size":  19416,
+                      "sha1":  "9dd4347e76ef5f18ad623b782e8d04d8510bd6c1",
+                      "size":  11909,
                       "mode":  "update"
                   },
                   {
