@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-10.1926",
+    "packVersion":  "2026-12-10.1956",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -186,6 +186,12 @@
                       "path":  "mods/chat_heads-0.15.7-fabric-1.21.jar",
                       "sha1":  "5f37d428e0cc5ff08ed73a21ee11af0dde4105c2",
                       "size":  86944,
+                      "mode":  "sync"
+                  },
+                  {
+                      "path":  "mods/cinematic_respawn-1.21.1-fabric-1.5.0.jar",
+                      "sha1":  "36a8a0dd524e9a4d359b2f9bc5a2dfe909102871",
+                      "size":  173070,
                       "mode":  "sync"
                   },
                   {
@@ -1120,18 +1126,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/accessories.json5",
-                      "sha1":  "dd0b30eec8a3de68c1b9141ec062a6b1c4bc767c",
-                      "size":  919,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/accessories_compat.json5",
-                      "sha1":  "8713bf822b4e73757a6c1e678879fbe30cc2b875",
-                      "size":  224,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/achiopt-common.toml",
                       "sha1":  "84cb86fb3b5725aa0112279b168e5b39065e92d3",
                       "size":  193,
@@ -1150,51 +1144,15 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/appleskin.json5",
-                      "sha1":  "4994b8afdf50b6412aa302a70c31a9f04bfb73fa",
-                      "size":  1327,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/attributespanel.json",
                       "sha1":  "c630b4dc05e79cc1e23bed31abaccdb289e113ad",
                       "size":  2848,
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/awesomedungeonnether_1.properties",
-                      "sha1":  "9236c6b332a860aba5f964297cdc2ee8b74456a6",
-                      "size":  1007,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/awesomedungeonocean_1.properties",
-                      "sha1":  "6254d866d12415ab42fbd522ca1f1b43c868080a",
-                      "size":  1572,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/awesomedungeon_1.properties",
-                      "sha1":  "cb353af68aa3d8ee20df46c5d0c3ce469d2f5ca6",
-                      "size":  1394,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/backslot.json5",
-                      "sha1":  "47effe5f88ba132a9d29641432a3d7fcc302d62d",
-                      "size":  503,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/BackTools.json5",
                       "sha1":  "f9e9f1f1ccdad70dba0a4e314a1dc09a000ddebd",
                       "size":  965,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/betterdeserttemples-fabric-1_21.toml",
-                      "sha1":  "984d1b7f376bc2095f80cfea7d631e5dc93ed94c",
-                      "size":  66,
                       "mode":  "update"
                   },
                   {
@@ -1213,18 +1171,6 @@
                       "path":  "config/betterjungletemples-fabric-1_21.toml",
                       "sha1":  "e42bea2a9396acb277430855d3c485efcd419032",
                       "size":  65,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/bettermineshafts-fabric-1_21.toml",
-                      "sha1":  "10ed3ebb8f0798c7a148af56256f8a05cf99c1a2",
-                      "size":  595,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/betterwitchhuts-fabric-1_21.toml",
-                      "sha1":  "2406cb4135c28a7ce234ec470a274a8995ecf3e5",
-                      "size":  41,
                       "mode":  "update"
                   },
                   {
@@ -1258,15 +1204,15 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/collective.json5",
-                      "sha1":  "dd275eba23d25c50bea5ca96f5243ec1782fc435",
-                      "size":  827,
+                      "path":  "config/cinematic_respawn.properties",
+                      "sha1":  "fb1137a7ea418c392cd3a3f9019b076f771bbc0b",
+                      "size":  152,
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/crawl.properties",
-                      "sha1":  "79a4e61c41c4b48d6c764481a0f525a3c8739b5a",
-                      "size":  61,
+                      "path":  "config/collective.json5",
+                      "sha1":  "dd275eba23d25c50bea5ca96f5243ec1782fc435",
+                      "size":  827,
                       "mode":  "update"
                   },
                   {
@@ -1291,12 +1237,6 @@
                       "path":  "config/DistantHorizons.toml",
                       "sha1":  "878da879693027249c2ccd58a7033ca6ed654ce4",
                       "size":  37984,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/distraction_free_recipes-client.toml",
-                      "sha1":  "be6890e40463fda33ed277a0a631d66dcd6d344d",
-                      "size":  364,
                       "mode":  "update"
                   },
                   {
@@ -1360,18 +1300,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/emi.css",
-                      "sha1":  "c4c7e1708ce791f0b0746ce29627db853a0c16d3",
-                      "size":  10180,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/emi_loot_config.toml",
-                      "sha1":  "bf9d7901da4b4768e5aad63472101b07f28976f1",
-                      "size":  921,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/enchant_limiter.json",
                       "sha1":  "cde30ac08f27c508282eb3fecc3b49b68d45c621",
                       "size":  267,
@@ -1393,6 +1321,12 @@
                       "path":  "config/entity_texture_features.json",
                       "sha1":  "5fc3d7567c74811f362b997baa24dc25c2163b6e",
                       "size":  1452,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/equipmentcompare.toml",
+                      "sha1":  "2b133d2afb05a2ec4a8b589b5f01f6f281352590",
+                      "size":  1461,
                       "mode":  "update"
                   },
                   {
@@ -1426,12 +1360,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/healingcampfire.json5",
-                      "sha1":  "d6beae5a6484a4964a01c6e949710aae3e4bb8ca",
-                      "size":  1229,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/healthbars-client-1.toml.bak",
                       "sha1":  "26039221b72aebee6e3d6c897197fcfab2908ba1",
                       "size":  10540,
@@ -1441,24 +1369,6 @@
                       "path":  "config/healthbars-client.toml",
                       "sha1":  "7e4060b9d0b860a5fa049c5fc4b1bf3fb9279f8a",
                       "size":  10544,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/horseman-client.toml",
-                      "sha1":  "37c3db6a0669e3d609572d5f9e655a6552ca87d1",
-                      "size":  2455,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/horseman-common.toml",
-                      "sha1":  "30f9c935a70a6506a9e2bb7d3ca9a7de733f909d",
-                      "size":  137,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/horseman-server.toml",
-                      "sha1":  "bdfab1b66665e7d37995f1f0d09efe2b7f1e9a08",
-                      "size":  6137,
                       "mode":  "update"
                   },
                   {
@@ -1481,7 +1391,7 @@
                   },
                   {
                       "path":  "config/iris.properties",
-                      "sha1":  "eb4435e18328e4427e0a0558757f43bd38972d23",
+                      "sha1":  "df51027e135ae0bc9b7eb483c55adf2423c51ad0",
                       "size":  295,
                       "mode":  "update"
                   },
@@ -1523,7 +1433,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "691ef97bad6ed95d45bfb8e653c94a4b316e5723",
+                      "sha1":  "bca044ed81a39c5b6b11e6a77f696da9c7640769",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -1543,12 +1453,6 @@
                       "path":  "config/loadingbackgrounds.json",
                       "sha1":  "d3fa27bba94bb8b560e3aa90cc3e31422e1a467f",
                       "size":  554,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/lootintegrations.json",
-                      "sha1":  "6adad20871965a45f3fc038bb7de306211ab504c",
-                      "size":  920,
                       "mode":  "update"
                   },
                   {
@@ -1579,12 +1483,6 @@
                       "path":  "config/moonlight-common.json",
                       "sha1":  "c4d8746e5cb8c78b8fdb3f8a91ae2215b9b40c18",
                       "size":  215,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/mostructures-config-v5.json5",
-                      "sha1":  "27e67517c6f120b35d24d232d01f51383fbd2f31",
-                      "size":  2592,
                       "mode":  "update"
                   },
                   {
@@ -1657,12 +1555,6 @@
                       "path":  "config/rightclickharvest.json5",
                       "sha1":  "803dc786a30a123759cd83d2e8f38d74f947c674",
                       "size":  609,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/settlement-roads.json",
-                      "sha1":  "22f5259252b9ef0a35425cdc53d264cb10cd347f",
-                      "size":  235,
                       "mode":  "update"
                   },
                   {
@@ -1750,12 +1642,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/tclayer.json5",
-                      "sha1":  "4c3705772aaa6eac28944dd4c828ede022514034",
-                      "size":  158,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/terrablender.toml",
                       "sha1":  "194a663d21fe1df84f7230013c470329088fa710",
                       "size":  988,
@@ -1783,24 +1669,6 @@
                       "path":  "config/trender.json",
                       "sha1":  "1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0",
                       "size":  47,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/uselessreptile.json5",
-                      "sha1":  "255d969547490951b9a52716fed34951668cf2c4",
-                      "size":  1418,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/uselessreptile_client.json5",
-                      "sha1":  "70ca1c4befa737e0454dbff65c13a7d5c93a1775",
-                      "size":  744,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/uselessreptile_mob_attributes.json5",
-                      "sha1":  "54d43794d03a82a3c466768e1f45d20594300b41",
-                      "size":  2530,
                       "mode":  "update"
                   },
                   {
@@ -1843,18 +1711,6 @@
                       "path":  "config/.puzzle_cache/mojangstudios.png",
                       "sha1":  "ca7a4e42588c46b80fc65f10ad1cbbc26de3518c",
                       "size":  12986,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/accessorify/client_config.toml",
-                      "sha1":  "bde89a3deef456d4fca0bd380a5feee3c2240c12",
-                      "size":  1604,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/accessorify/config.toml",
-                      "sha1":  "44040c5347825e6196b36bdd6cb121f17140278e",
-                      "size":  789,
                       "mode":  "update"
                   },
                   {
@@ -1954,30 +1810,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/betterdeserttemples/README.txt",
-                      "sha1":  "3fd4689974bc7e865ac4e87bbaa3c69fec37efc3",
-                      "size":  718,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/betterdeserttemples/fabric-1_21/armorstands.json",
-                      "sha1":  "2e626738752c6f7480e8f8ffadaf5540e72aa9d6",
-                      "size":  1344,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/betterdeserttemples/fabric-1_21/itemframes.json",
-                      "sha1":  "fbf2b225d9b6c8acbb0aad64a576087aa5e4efe2",
-                      "size":  824,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/betterdeserttemples/fabric-1_21/README.txt",
-                      "sha1":  "80a9d927f4978590ec21d5ae2e2a8e68b16f3277",
-                      "size":  1683,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/betterfortresses/README.txt",
                       "sha1":  "958b02dbaaa4530e96ea270f6a024df64e5cc057",
                       "size":  871,
@@ -1999,12 +1831,6 @@
                       "path":  "config/better_lib/common.json",
                       "sha1":  "6a944720e98e589f7b03fea417e65e180e1d3794",
                       "size":  6439,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/chunky/config.json",
-                      "sha1":  "a8157f2e1e649b891aaccb8ec83d38c84429c82a",
-                      "size":  146,
                       "mode":  "update"
                   },
                   {
@@ -2572,14 +2398,8 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/emixx/emixx-client.toml",
-                      "sha1":  "37942ca15097f25463342cda92c92ee602b95297",
-                      "size":  1176,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/fabric/indigo-renderer.properties",
-                      "sha1":  "66de5122d32dc6b1f01b36577c49024aeb328b91",
+                      "sha1":  "733672808507c8cd4c9f63c7f0b52192d17aa523",
                       "size":  290,
                       "mode":  "update"
                   },
@@ -2698,12 +2518,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/gazebo/villages.json",
-                      "sha1":  "28947e65366fce06083f9a1420543ddd52642763",
-                      "size":  1043,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/iceandfire/iaf-client.json",
                       "sha1":  "9e73308e7fa6fa3bfc32bfbb51016f4b876d817d",
                       "size":  109,
@@ -2767,42 +2581,6 @@
                       "path":  "config/jei/recipe-category-sort-order.ini",
                       "sha1":  "f924c328dd4dac907515c1ab13a144c92a4da0a3",
                       "size":  727,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/jei/world/local/lookupHistory.json",
-                      "sha1":  "19f8a93efdf975aba074f971d0b8b4ace19139a1",
-                      "size":  1963,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/jei/world/local/New_World__1/bookmarks.json",
-                      "sha1":  "f28cd3ccba20d1a6392f9d40f70c7d0b0aadb2e2",
-                      "size":  124,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/jei/world/local/New_World__1/lookupHistory.json",
-                      "sha1":  "7341e1b0261a0476a8a59629476af19976522ab3",
-                      "size":  6639,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/jei/world/local/TEST/lookupHistory.json",
-                      "sha1":  "599c27e551116500ed6865267d5f83de8bc2f0ca",
-                      "size":  334,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/jei/world/local/___________6/lookupHistory.json",
-                      "sha1":  "3c111a8a93520953189a6b7ed7497a521a0621a8",
-                      "size":  1029,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/jei/world/server/Minecraft Server (localhost)/lookupHistory.json",
-                      "sha1":  "bde69230ddd80c4f7bdc6c0e9ba7ccfc21ff1343",
-                      "size":  2233,
                       "mode":  "update"
                   },
                   {
@@ -3082,12 +2860,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/puffish_skills/config.json",
-                      "sha1":  "b5b81101a7458b4c026d44b7dbd505105c5c5514",
-                      "size":  42,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/relics/effects.json",
                       "sha1":  "4ef106e34ce97ff5636d8dc733079749f7841ac8",
                       "size":  10769,
@@ -3121,18 +2893,6 @@
                       "path":  "config/rogues/villages.json",
                       "sha1":  "59222cbcc617f6e4c17d6642d9799e8b520583f9",
                       "size":  1049,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/rpgclassselection/client.toml",
-                      "sha1":  "30073be395011f1bc8d1ad951e7cabb00f13a1c9",
-                      "size":  405,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/rpgclassselection/server.toml",
-                      "sha1":  "3d8460400bc9282292bf5d57fa9511580b50202b",
-                      "size":  468,
                       "mode":  "update"
                   },
                   {
@@ -3178,12 +2938,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/skill_tree_rpgs/effects.json",
-                      "sha1":  "de22178296cba06409bb78cb34f66c46a4496fae",
-                      "size":  19,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/spark/activity.json",
                       "sha1":  "fde13179d485f5aae29ce1f1991dc80180e15d34",
                       "size":  374,
@@ -3193,24 +2947,6 @@
                       "path":  "config/spark/config.json",
                       "sha1":  "33b6644f61573b11848cde9419529737418e0207",
                       "size":  117,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/spark/profile-2026-08-22_14.45.26.sparkprofile",
-                      "sha1":  "ef01ce53b8b262f5981afa6739ff734a30196712",
-                      "size":  6819877,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/spark/tmp/about.txt",
-                      "sha1":  "a63da50166561c948dc39484f0d88990cdbe29a0",
-                      "size":  585,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/spark/tmp-client/about.txt",
-                      "sha1":  "a63da50166561c948dc39484f0d88990cdbe29a0",
-                      "size":  585,
                       "mode":  "update"
                   },
                   {
@@ -11428,36 +11164,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/underground_village/common.json",
-                      "sha1":  "a2d6de9de5cc935aa4418a732e6d2e9eabdb3709",
-                      "size":  867,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/vanilla_structures/placement_structure_config-had-error.json5",
-                      "sha1":  "e594eee6eeacc95ee9d2ab5decbd2331b348e7b8",
-                      "size":  1690,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/vanilla_structures/placement_structure_config.json5",
-                      "sha1":  "2df88f9da1e31229125fc81ee57ce897f54f0cb5",
-                      "size":  1938,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/vanilla_structures/toggle_structure_config-had-error.json5",
-                      "sha1":  "92ec3d59938ce30acbd996f907a66ea66a28a66f",
-                      "size":  1423,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/vanilla_structures/toggle_structure_config.json5",
-                      "sha1":  "1d3a26ff34edb8091a9deee5124bd4d349d97731",
-                      "size":  1584,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "config/villagernames/customnames.txt",
                       "sha1":  "da39a3ee5e6b4b0d3255bfef95601890afd80709",
                       "size":  0,
@@ -11543,8 +11249,8 @@
                   },
                   {
                       "path":  "config/waila/waila_plugins.json5",
-                      "sha1":  "9dd4347e76ef5f18ad623b782e8d04d8510bd6c1",
-                      "size":  11909,
+                      "sha1":  "ef7a627794f4fb107e3d12cc0be996e955c99b03",
+                      "size":  19416,
                       "mode":  "update"
                   },
                   {
@@ -11698,36 +11404,6 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/yyzsbackpack/yyzsbackpack.json",
-                      "sha1":  "7eaeb9708f68ce2cbaeca60ce5577be5290b1388",
-                      "size":  2062,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/yyzsbackpack/materials/diamond.json",
-                      "sha1":  "804d80814f82c8666520b453b9b3eca85a7fa1b4",
-                      "size":  239,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/yyzsbackpack/materials/gold.json",
-                      "sha1":  "bff0043f2886c2d03aea4cb5aad8267bdd5ec2a0",
-                      "size":  232,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/yyzsbackpack/materials/iron.json",
-                      "sha1":  "5d4b89b2faf0f9cc081882e24215318a10c8b9c8",
-                      "size":  232,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/yyzsbackpack/materials/netherite.json",
-                      "sha1":  "597a4b22e0928e8af7d268da71a02f5493b0a357",
-                      "size":  243,
-                      "mode":  "update"
-                  },
-                  {
                       "path":  "shaderpacks/BSL_v10.1.1.zip",
                       "sha1":  "6975d0161f22a5f6abf01a51fd9eedbd50c96cc3",
                       "size":  1125052,
@@ -11735,8 +11411,8 @@
                   },
                   {
                       "path":  "options.txt",
-                      "sha1":  "d3788283b019f8f2a7316cd460753a84b7f80a3d",
-                      "size":  10425,
+                      "sha1":  "ea72e30aba11fdb1fcc347b982c72a36b683ed7b",
+                      "size":  10484,
                       "mode":  "update"
                   }
               ],

@@ -195,6 +195,7 @@ key_keybindings.spell_engine.spell_hotbar_8:key.keyboard.unknown
 key_keybindings.spell_engine.spell_hotbar_9:key.keyboard.unknown
 key_key.trashslot.toggle:key.keyboard.t
 key_key.trashslot.toggle_lock:key.keyboard.unknown
+key_equipmentcompare.key.showTooltips:key.keyboard.unknown
 key_key.trashslot.delete:key.keyboard.delete
 key_key.push_to_talk:key.keyboard.unknown
 key_key.whisper:key.keyboard.unknown
