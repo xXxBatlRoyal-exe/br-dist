@@ -1,0 +1,4 @@
+{
+  // Icons used across the menus. Values: hash:<texture hash>, base64:<value>, item:<material>, head:<name>
+  "icons": {}
+}

@@ -1,0 +1,262 @@
+{
+  "language": {
+    // Display name of the language
+    "name": "English",
+    // ISO language code
+    "code": "en",
+    // Author or translator of this language file
+    "author": "MagicUtils Team",
+    // Version of the language file
+    "version": "1.0"
+  },
+  "magicutils": {},
+  // Custom messages defined by plugins
+  "messages": {
+    "effects": {
+      "action": {
+        "effects": {
+          "desc": "<gray>Pick a nasty effect for the player"
+        },
+        "fake_death": {
+          "desc": "<gray>Broadcast a fake death message"
+        },
+        "scare": "<light_purple>Scare",
+        "fake_lightning": {
+          "desc": "<gray>A harmless lightning strike"
+        }
+      },
+      "scared": "<green>Scared <white>{0}</white>.",
+      "pick": {
+        "hint": "<yellow>Click to apply it to <white>{0}",
+        "title": "<dark_gray>Pick an effect"
+      },
+      "applied": "<green>Applied <white>{0}</white> to <white>{1}</white>.",
+      "death": "<green>Faked the death of <white>{0}</white>.",
+      "lightning": "<green>Struck <white>{0}</white> with fake lightning."
+    },
+    "bindings": {
+      "none": "<gray>The held item has no binding.",
+      "not-bound": "<gray>Not on the held item",
+      "clear": "<red>Clear the binding",
+      "bind": {
+        "hint": "<yellow>Click to bind to the item in your hand"
+      },
+      "bound": "<green>Bound to the held item",
+      "saved": "<green>Bound <white>{0}</white> to the held item.",
+      "hold-item": "<red>Hold an item to bind an action to it.",
+      "cleared": "<yellow>Binding removed from the held item.",
+      "held": "<gray>Held item binding: <white>{0}"
+    },
+    "settings": {
+      "hide-commands": {
+        "description": "<gray>/troll and /ghost stay out of tab completion"
+      },
+      "reload": {
+        "done": "<green>Configuration reloaded."
+      },
+      "title": "<dark_gray>Settings",
+      "hide-plugins": "<green>Hide from /plugins",
+      "modules": "<green>Modules loaded <gray>{0}",
+      "language": "<green>Language <gray>{0}",
+      "sounds": {
+        "description": "<gray>Play a sound on open and click"
+      }
+    },
+    "player": {
+      "actions": {
+        "empty": "<gray>No actions are registered yet",
+        "hint": "<gray>Add a module folder to get more actions"
+      },
+      "title": "<dark_gray>{0}"
+    },
+    "modes": {
+      "chain": {
+        "mode": {
+          "rigid": "rigid"
+        },
+        "style": "<gold>Drawn as <gray>{0}",
+        "inertia": "<green>Momentum",
+        "length": "<green>Chain length <gray>{0} blocks",
+        "unlinked": "<yellow>Chain removed.",
+        "linked": "<green>Players chained together.",
+        "entry": {
+          "selected": "<aqua>Selected (click to unselect)",
+          "unlink": "<dark_gray>Right click to unlink",
+          "linked": "<green>Chained with <white>{0}",
+          "select": "<yellow>Click to select for linking"
+        },
+        "name": "<gold>Chained together",
+        "visual": "<green>Visible chain",
+        "description": "<gray>Two players share a chain, inventory, health and death",
+        "link": {
+          "hint": "<gray>They will share everything and be tethered"
+        }
+      }
+    },
+    "events": {
+      "bossbar": {
+        "adjust": "<dark_gray>Click to cycle OFF / ADMINS / ALL"
+      },
+      "fired": "<green>A random event was fired.",
+      "entry": {
+        "fake_lag": "<white>Fake lag for everyone",
+        "random_effects": "<white>Random effects",
+        "fireworks": "<white>Firework show",
+        "freeze_all": "<white>Freeze",
+        "swap_inventory": "<white>Swap inventories",
+        "real_boom": "<white>Real explosion",
+        "mob_crowd": "<white>Mob crowd",
+        "fake_chat": "<white>Fake chat message",
+        "heal_feed": "<white>Full heal",
+        "glowing": "<white>Glowing",
+        "storm_night": "<white>Storm and night",
+        "spin": "<white>Spin",
+        "jumpscare": "<white>Jumpscare",
+        "gather": "<white>Gather everyone",
+        "gift": "<white>Free gift",
+        "fire": "<dark_gray>Right click to fire it now",
+        "random_tp": "<white>Random teleport",
+        "item_rain": "<white>Item rain",
+        "anonymous": "<white>Anonymous",
+        "fall_to_bedrock": "<white>Fall to bedrock",
+        "launch_up": "<white>Launch up",
+        "chunk_wipe": "<white>Wipe the chunk",
+        "scramble_inventory": "<white>Scramble inventory",
+        "dangerous": "<red>Dangerous",
+        "fake_creeper": "<white>Fake creeper",
+        "speed_chaos": "<white>Speed chaos",
+        "scatter": "<white>Scatter everyone",
+        "safe": "<gray>Safe",
+        "swap": "<white>Swap two players"
+      },
+      "fire-now": "<gold>Fire an event now",
+      "interval": "<green>Interval <gray>{0} min",
+      "bar": {
+        "title": "<light_purple>Next event in <white>{0}s"
+      },
+      "reveal": {
+        "header": "<gray>Next Event:"
+      },
+      "toggle": "<green>Automatic events"
+    },
+    "ghost": {
+      "usage": "<gray>Usage: <white>/ghost [on|off|<player>] [on|off]",
+      "action": {
+        "hint": "<yellow>Click to toggle it for yourself",
+        "off": "<gray>Currently: <red>off",
+        "name": "<aqua>Ghost mode",
+        "on": "<gray>Currently: <green>on"
+      },
+      "enabled": {
+        "self": "<green>Ghost mode enabled. Nobody can see you.",
+        "other": "<green>Ghost mode enabled for <white>{0}</white>."
+      },
+      "disabled": {
+        "other": "<yellow>Ghost mode disabled for <white>{0}</white>.",
+        "self": "<yellow>Ghost mode disabled. You are visible again."
+      },
+      "muted": "<gray>Ghost mode swallowed that. Start with <white>!</white> to send it anyway."
+    },
+    "lag": {
+      "action": {
+        "name": "<gold>Fake lag",
+        "adjust": "<dark_gray>Right click to change power (1-10)",
+        "delay": "<gray>Delay: <white>{0}</white>",
+        "off": "<yellow>Left click to start",
+        "description": "<gray>Rubberband the player and fake a high ping in tab",
+        "power": "<gray>Power: <white>{0}</white>/10",
+        "on": "<green>Running, click to stop"
+      },
+      "started": "<green>Fake lag (power {1}) started on <white>{0}</white>.",
+      "delay": {
+        "prompt": "<gray>Type a delay, for example <white>500ms</white> or <white>2s</white>",
+        "set": "<gray>Packet delay set to <white>{0}</white>.",
+        "adjust": "<dark_gray>Shift-right click to type an exact delay",
+        "bad": "<red>Could not read that. Try <white>500ms</white>, <white>2s</white> or <white>1s 500ms</white>."
+      },
+      "power": "<gray>Lag power set to <white>{0}</white>/10.",
+      "stopped": "<yellow>Fake lag stopped on <white>{0}</white>."
+    },
+    "common": {
+      "toggle": {
+        "off": "<red>● Disabled <gray>(click to turn on)",
+        "on": "<green>● Enabled <gray>(click to turn off)"
+      },
+      "search": {
+        "prompt": "<gray>Type a nickname",
+        "clear": "<gray>Leave the field empty to clear it",
+        "active": "<gray>Filter: <white>{0}"
+      },
+      "close": "<red>Close",
+      "previous": "<yellow>Previous page",
+      "player-not-found": "<red>Player <white>{0}</white> was not found.",
+      "page": "<gray>Page <white>{0}</white> of <white>{1}</white>",
+      "next": "<yellow>Next page",
+      "no-permission": "<red>You are not allowed to do that.",
+      "back": "<yellow>Back",
+      "players-only": "<red>Only a player can run this."
+    },
+    "players": {
+      "empty": "<gray>Nobody is online right now",
+      "entry": {
+        "ping": "<gray>Ping: <white>{0} ms",
+        "health": "<gray>Health: <white>{0}",
+        "world": "<gray>World: <white>{0}",
+        "hint": "<yellow>Click to open the action menu"
+      },
+      "title": "<dark_gray>Players"
+    },
+    "hub": {
+      "tab": {
+        "bindings": {
+          "title": "<gold>Bindings",
+          "description": "<gray>Bind trolls to items and keys"
+        },
+        "events": {
+          "description": "<gray>Scheduled and triggered trolls",
+          "title": "<light_purple>Events"
+        },
+        "players": {
+          "online": "<gray>Online: <white>{0}",
+          "description": "<gray>Pick a player and troll them",
+          "title": "<aqua>Players"
+        },
+        "modes": {
+          "title": "<gold>Modes",
+          "description": "<gray>Special linked-player game modes"
+        },
+        "settings": {
+          "title": "<green>Settings",
+          "description": "<gray>Plugin configuration"
+        }
+      },
+      "title": "<dark_gray>LetsTroll"
+    },
+    "mannequin": {
+      "spawned": "<green>Preset <white>{0}</white> is now standing in front of <white>{1}</white>.",
+      "add": {
+        "name": "<green>Add a preset",
+        "usage": "<red>Format: <white>id skin</white>, for example <white>steve Notch</white>",
+        "prompt": "<gray>Type: <white>id nick_or_link</white> (name, profile link, texture hash or base64)",
+        "hint": "<gray>Click and type it in chat"
+      },
+      "cleared": "<yellow>Removed every fake player near <white>{0}</white>.",
+      "action": {
+        "name": "<gold>Fake player",
+        "description": "<gray>Drop a nameless copy of a player in front of them",
+        "presets": "<gray>Presets: <white>{0}"
+      },
+      "preset": {
+        "remove": "<dark_gray>Right click to delete (admin)",
+        "mirror": "the victim itself",
+        "hint": "<yellow>Click to show it to <white>{0}",
+        "skin": "<gray>Skin: <white>{0}"
+      },
+      "title": "<dark_gray>Fake player",
+      "added": "<green>Preset <white>{0}</white> saved.",
+      "removed": "<yellow>Preset <white>{0}</white> deleted.",
+      "clear": "<red>Remove the fake players"
+    },
+    "prefix": "<gradient:#a855f7:#ec4899>[Let's Troll]</gradient> "
+  }
+}

@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-10.1956",
+    "packVersion":  "2026-12-12.1951",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -147,6 +147,12 @@
                       "mode":  "sync"
                   },
                   {
+                      "path":  "mods/br_reload_server-1.0.0.jar",
+                      "sha1":  "1e1813088db6712192572a8a10cb715092bc8b07",
+                      "size":  19943,
+                      "mode":  "sync"
+                  },
+                  {
                       "path":  "mods/br_shard_cooldown-1.0.0.jar",
                       "sha1":  "a54cb25d75aa1e1e8e23bf788bcee859b66cd0c0",
                       "size":  2671,
@@ -156,6 +162,12 @@
                       "path":  "mods/br_spellbook_table-1.4.0.jar",
                       "sha1":  "ca4b4c999de6295681aabb76ab1768e3eb8a40ce",
                       "size":  8203,
+                      "mode":  "sync"
+                  },
+                  {
+                      "path":  "mods/br_troll-1.0.0.jar",
+                      "sha1":  "93ae32de36d2b0fb67677f8b37f9c04cb786f1b6",
+                      "size":  88860,
                       "mode":  "sync"
                   },
                   {
@@ -252,6 +264,12 @@
                       "path":  "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
                       "sha1":  "4357b4d19fab818780c94f0e43dad1cc931634b2",
                       "size":  28289212,
+                      "mode":  "sync"
+                  },
+                  {
+                      "path":  "mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+                      "sha1":  "6646ca07ee59ceb2545d3301e396a100401f4537",
+                      "size":  30175105,
                       "mode":  "sync"
                   },
                   {
@@ -1187,8 +1205,8 @@
                   },
                   {
                       "path":  "config/capes.json5",
-                      "sha1":  "a1be292ae19ace7ffa2267247de030bd2807b8c9",
-                      "size":  240,
+                      "sha1":  "ca90c5837ca87d96e6e5dae7f0b2dd41677e66b3",
+                      "size":  249,
                       "mode":  "update"
                   },
                   {
@@ -1216,6 +1234,12 @@
                       "mode":  "update"
                   },
                   {
+                      "path":  "config/config.jsonc",
+                      "sha1":  "27a9785e8f150027303a8ca717808b09fc6c2887",
+                      "size":  2901,
+                      "mode":  "update"
+                  },
+                  {
                       "path":  "config/creativecore-client.json",
                       "sha1":  "2ac12a74fc6c40a697dfeb4ee9eda22e9241a6b7",
                       "size":  23,
@@ -1235,8 +1259,8 @@
                   },
                   {
                       "path":  "config/DistantHorizons.toml",
-                      "sha1":  "878da879693027249c2ccd58a7033ca6ed654ce4",
-                      "size":  37984,
+                      "sha1":  "8405a2b759b230406884cc5202305c30053812dd",
+                      "size":  39183,
                       "mode":  "update"
                   },
                   {
@@ -1360,6 +1384,12 @@
                       "mode":  "update"
                   },
                   {
+                      "path":  "config/heads.jsonc",
+                      "sha1":  "65ded0b5fd2db9a49966431eb78ed46743e16959",
+                      "size":  130,
+                      "mode":  "update"
+                  },
+                  {
                       "path":  "config/healthbars-client-1.toml.bak",
                       "sha1":  "26039221b72aebee6e3d6c897197fcfab2908ba1",
                       "size":  10540,
@@ -1391,7 +1421,7 @@
                   },
                   {
                       "path":  "config/iris.properties",
-                      "sha1":  "df51027e135ae0bc9b7eb483c55adf2423c51ad0",
+                      "sha1":  "fd8d6309874265cf6b295beb8b49ed3c767d90b4",
                       "size":  295,
                       "mode":  "update"
                   },
@@ -1433,7 +1463,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "bca044ed81a39c5b6b11e6a77f696da9c7640769",
+                      "sha1":  "de929cba86bc6529cf83a6607ae6973d680db396",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -1559,8 +1589,8 @@
                   },
                   {
                       "path":  "config/skinlayers.json",
-                      "sha1":  "9552e0366319f47881639dbcb36713bbfad98a58",
-                      "size":  497,
+                      "sha1":  "11124f456de51b160147a7d0f506ec746ad0ded5",
+                      "size":  516,
                       "mode":  "update"
                   },
                   {
@@ -1637,8 +1667,8 @@
                   },
                   {
                       "path":  "config/takesapillage.json",
-                      "sha1":  "a74ecd1583c1a7f8d5a2963e8cb9ca791e650fec",
-                      "size":  272,
+                      "sha1":  "c61a133d6c59a9c08ee0dceb12997e20f986d3d7",
+                      "size":  282,
                       "mode":  "update"
                   },
                   {
@@ -1679,8 +1709,8 @@
                   },
                   {
                       "path":  "config/waveycapes.json",
-                      "sha1":  "8ad584f8d837cd849ebe8a98032928a201ef898d",
-                      "size":  179,
+                      "sha1":  "b6f9f71a778eb6e2daf4818644d167a69f6271ff",
+                      "size":  187,
                       "mode":  "update"
                   },
                   {
@@ -2399,7 +2429,7 @@
                   },
                   {
                       "path":  "config/fabric/indigo-renderer.properties",
-                      "sha1":  "733672808507c8cd4c9f63c7f0b52192d17aa523",
+                      "sha1":  "e541401bc6a1e3a2e6f2f15749a78b57f65b37e8",
                       "size":  290,
                       "mode":  "update"
                   },
@@ -2623,6 +2653,12 @@
                       "path":  "config/konkrete/locals/pt_br.local",
                       "sha1":  "9c324fb4d33106366e6cbb5400c8c34f11539d34",
                       "size":  322,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/lang/en.jsonc",
+                      "sha1":  "654ce3d0a78abb9ee675baa55fff6d34b433e111",
+                      "size":  10086,
                       "mode":  "update"
                   },
                   {
@@ -2945,8 +2981,8 @@
                   },
                   {
                       "path":  "config/spark/config.json",
-                      "sha1":  "33b6644f61573b11848cde9419529737418e0207",
-                      "size":  117,
+                      "sha1":  "523b5d6c8bfdb11f9b993c1642df22eef46cbf9d",
+                      "size":  120,
                       "mode":  "update"
                   },
                   {
@@ -11164,6 +11200,18 @@
                       "mode":  "update"
                   },
                   {
+                      "path":  "config/vanilla_structures/placement_structure_config.json5",
+                      "sha1":  "2df88f9da1e31229125fc81ee57ce897f54f0cb5",
+                      "size":  1938,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/vanilla_structures/toggle_structure_config.json5",
+                      "sha1":  "1d3a26ff34edb8091a9deee5124bd4d349d97731",
+                      "size":  1584,
+                      "mode":  "update"
+                  },
+                  {
                       "path":  "config/villagernames/customnames.txt",
                       "sha1":  "da39a3ee5e6b4b0d3255bfef95601890afd80709",
                       "size":  0,
@@ -11225,8 +11273,8 @@
                   },
                   {
                       "path":  "config/waila/category_entries.json5",
-                      "sha1":  "76e013d948b2b145c13cbc0f8d1a961b19593245",
-                      "size":  1425,
+                      "sha1":  "318fc26d7faf1b6972839fcbff9ab09c0d100cf2",
+                      "size":  1457,
                       "mode":  "update"
                   },
                   {

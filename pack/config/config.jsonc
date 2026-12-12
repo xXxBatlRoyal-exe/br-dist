@@ -1,0 +1,100 @@
+{
+  // Language used for menus and messages, matches a file in lang/
+  "language": "en",
+  // Module ids that should stay disabled, for example: [ghost]
+  "disabled-modules": [],
+  "menu": {
+    // Item that fills the empty slots of every menu
+    "filler": "minecraft:gray_stained_glass_pane",
+    // Height of every menu, from 3 to 6 rows
+    "rows": 6,
+    // How many player heads fit on one page
+    "players-per-page": 28,
+    // How often an open menu redraws itself, in ticks, 0 turns it off
+    "refresh-ticks": 40,
+    "sounds": {
+      "enabled": true,
+      "open": "minecraft:block.barrel.open",
+      "click": "minecraft:ui.button.click",
+      "toggle-on": "minecraft:block.note_block.pling",
+      "toggle-off": "minecraft:block.note_block.bass",
+      "error": "minecraft:entity.villager.no"
+    }
+  },
+  "hide": {
+    // Drop LetsTroll from the server plugin list so it never appears in /plugins for anyone (may break on future Paper versions)
+    "plugin": true,
+    // Rewrite /plugins and /version for players without letstroll.admin
+    "plugins-command": true,
+    // Hide /troll and /ghost from tab completion for players without letstroll.use
+    "commands": true
+  },
+  "modules": {
+    "ghost": {
+      "creative": false,
+      "hide-entity": true,
+      "hide-from-tab": true,
+      "silent-join-quit": true,
+      "hide-chat": true,
+      "mute-chat": true,
+      "hide-from-list": true,
+      "ignore-world": true,
+      "invulnerable": true,
+      "mobs-ignore": true,
+      "no-hunger": true,
+      "noclip-on-sprint": true,
+      "persist": true
+    },
+    "chain": {
+      "chain-length": 20.0,
+      "link-mode": "ELASTIC",
+      "inertia": true,
+      "inertia-strength": 0.55,
+      "visual-chain": true,
+      "chain-style": "LINKS",
+      "link-block": "minecraft:iron_chain",
+      "link-thickness": 0.32,
+      "link-length": 0.75,
+      "sag": 1.6,
+      "tension-sound": true,
+      "links": []
+    },
+    "events": {
+      "enabled": false,
+      "interval-minutes": 5.0,
+      "boss-bar": "OFF",
+      "events": {}
+    },
+    "effects": {
+      "duration-seconds": 6,
+      "effects": [
+        "minecraft:blindness",
+        "minecraft:nausea",
+        "minecraft:levitation",
+        "minecraft:darkness",
+        "minecraft:slowness",
+        "minecraft:glowing"
+      ]
+    },
+    "lag": {
+      "strength": 5,
+      "delay-millis": 0,
+      "duration-seconds": 0.0,
+      "hold-packets": true,
+      "dangerous": false
+    },
+    "mannequin": {
+      "presets": {
+        "mirror": "%target%",
+        "notch": "Notch",
+        "jeb": "jeb_",
+        "dinnerbone": "Dinnerbone",
+        "herobrine": "Herobrine"
+      },
+      "lifetime-seconds": 1.5,
+      "distance": 2.0,
+      "face-player": true,
+      "visible-only-to-target": true
+    }
+  }
+}
