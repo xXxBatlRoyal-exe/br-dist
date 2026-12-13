@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-13.1106",
+    "packVersion":  "2026-12-13.1121",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -166,8 +166,8 @@
                   },
                   {
                       "path":  "mods/br_troll-1.0.0.jar",
-                      "sha1":  "93ae32de36d2b0fb67677f8b37f9c04cb786f1b6",
-                      "size":  88860,
+                      "sha1":  "d49c00a70973912f2a18cb573d1e528cedc2811a",
+                      "size":  90316,
                       "mode":  "sync"
                   },
                   {
@@ -1198,6 +1198,12 @@
                       "mode":  "update"
                   },
                   {
+                      "path":  "config/br_reload_server.json",
+                      "sha1":  "3e312d8068d6c0ab21ff6acce226246800a196ee",
+                      "size":  202,
+                      "mode":  "update"
+                  },
+                  {
                       "path":  "config/capes.json5",
                       "sha1":  "ca90c5837ca87d96e6e5dae7f0b2dd41677e66b3",
                       "size":  249,
@@ -1457,7 +1463,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "b7638587b40ec831861e177a66c29c3062619fc2",
+                      "sha1":  "04c078cc9810002b071241691a35248ace0d4bc3",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -11447,8 +11453,8 @@
                   },
                   {
                       "path":  "config/xaero/minimap/server_profiles/default.cfg",
-                      "sha1":  "9e320dee130c36e60402672ebb114b5d24c0370c",
-                      "size":  99,
+                      "sha1":  "ac829aa0cce804213908795acf36b5ed1f6c6921",
+                      "size":  98,
                       "mode":  "update"
                   },
                   {
