@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-12.1951",
+    "packVersion":  "2026-12-13.1106",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -27,9 +27,9 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/AmbientSounds_FABRIC_v6.3.8_mc1.21.1.jar",
-                      "sha1":  "dc7248864901411ec5289d945133c94d8c0e8f64",
-                      "size":  84820510,
+                      "path":  "mods/AmbientSounds_FABRIC_v6.3.12_mc1.21.1.jar",
+                      "sha1":  "8f9eb73f237d8e3c84538996c99bd19a655b1920",
+                      "size":  84824540,
                       "mode":  "sync"
                   },
                   {
@@ -261,12 +261,6 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
-                      "sha1":  "4357b4d19fab818780c94f0e43dad1cc931634b2",
-                      "size":  28289212,
-                      "mode":  "sync"
-                  },
-                  {
                       "path":  "mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
                       "sha1":  "6646ca07ee59ceb2545d3301e396a100401f4537",
                       "size":  30175105,
@@ -321,9 +315,9 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/dummmmmmy-fabric-1.21-2.1.0.jar",
-                      "sha1":  "f2eac910c1924829b5931271e58358bb9eb6b7a2",
-                      "size":  215269,
+                      "path":  "mods/dummmmmmy-1.21-2.1.2-fabric.jar",
+                      "sha1":  "84e792139e1cb949ec8d724ce01550e767a04305",
+                      "size":  217148,
                       "mode":  "sync"
                   },
                   {
@@ -465,9 +459,9 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/HealthBars-v21.1.0-1.21.1-Fabric.jar",
-                      "sha1":  "3da5d823854af336895f2176bdd21c1996171163",
-                      "size":  111628,
+                      "path":  "mods/healthbars-v21.1.1-mc1.21.1-fabric.jar",
+                      "sha1":  "ed81c20ec9e06dcfdbbbf37efecd67bd237bba1a",
+                      "size":  111830,
                       "mode":  "sync"
                   },
                   {
@@ -573,9 +567,9 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/kevs_attributes_panel-fabric-1.3.4.jar",
-                      "sha1":  "b072ce6f5cfb1de5773120ba974c1be55645c0a8",
-                      "size":  227652,
+                      "path":  "mods/kevs_attributes_panel-fabric-1.3.7.jar",
+                      "sha1":  "89c7da2d00446e481c15e5644587065899de24e9",
+                      "size":  257743,
                       "mode":  "sync"
                   },
                   {
@@ -813,9 +807,9 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/PuzzlesLib-v21.1.56-mc1.21.1-Fabric.jar",
-                      "sha1":  "646b5f410aee35bdca60d9367cd91d534dd73081",
-                      "size":  1468791,
+                      "path":  "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
+                      "sha1":  "fc946af8992dbf77a1de98b2e9fbdb72071b495c",
+                      "size":  1507756,
                       "mode":  "sync"
                   },
                   {
@@ -963,9 +957,9 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/team_capes-fabric-1.1.1+1.21.jar",
-                      "sha1":  "d89ea193334e2e3df185a452fc40721b612503c9",
-                      "size":  33435,
+                      "path":  "mods/team_capes-fabric-1.1.2+1.21.jar",
+                      "sha1":  "03a9f44aa3b582018f0ea1c1f82fc10117880edf",
+                      "size":  61443,
                       "mode":  "sync"
                   },
                   {
@@ -1041,9 +1035,9 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/waveycapes-fabric-1.11.0-mc1.21.1.jar",
-                      "sha1":  "dc5c3dc601215ff1aa27b25257142643c4832386",
-                      "size":  1787055,
+                      "path":  "mods/waveycapes-fabric-1.11.3-mc1.21.1.jar",
+                      "sha1":  "c51800ebca81b48604071e31dcaa7043d4cc2272",
+                      "size":  1782952,
                       "mode":  "sync"
                   },
                   {
@@ -1259,8 +1253,8 @@
                   },
                   {
                       "path":  "config/DistantHorizons.toml",
-                      "sha1":  "8405a2b759b230406884cc5202305c30053812dd",
-                      "size":  39183,
+                      "sha1":  "7923446f98853619c3abfdbea154f18b99eb502c",
+                      "size":  39182,
                       "mode":  "update"
                   },
                   {
@@ -1271,8 +1265,8 @@
                   },
                   {
                       "path":  "config/dummmmmmy-client.json",
-                      "sha1":  "1a5f5e6712236e9876596cc479b35a168ffb078f",
-                      "size":  997,
+                      "sha1":  "813c3429627d3f56905d5043c7e79955bfe255d9",
+                      "size":  965,
                       "mode":  "update"
                   },
                   {
@@ -1421,7 +1415,7 @@
                   },
                   {
                       "path":  "config/iris.properties",
-                      "sha1":  "fd8d6309874265cf6b295beb8b49ed3c767d90b4",
+                      "sha1":  "6936ab5a8da56f703d215731365a3ab0f12c9c7a",
                       "size":  295,
                       "mode":  "update"
                   },
@@ -1463,7 +1457,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "de929cba86bc6529cf83a6607ae6973d680db396",
+                      "sha1":  "b7638587b40ec831861e177a66c29c3062619fc2",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -2428,8 +2422,20 @@
                       "mode":  "update"
                   },
                   {
+                      "path":  "config/embersatlas/client.json",
+                      "sha1":  "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+                      "size":  2,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/embersatlas/rules.json",
+                      "sha1":  "acdf109650c61563733dc0edfb6cda0ab0040d35",
+                      "size":  773,
+                      "mode":  "update"
+                  },
+                  {
                       "path":  "config/fabric/indigo-renderer.properties",
-                      "sha1":  "e541401bc6a1e3a2e6f2f15749a78b57f65b37e8",
+                      "sha1":  "0ba5b6026eade8dedc25500141a77cd41108a67c",
                       "size":  290,
                       "mode":  "update"
                   },
@@ -2986,6 +2992,18 @@
                       "mode":  "update"
                   },
                   {
+                      "path":  "config/spark/tmp/about.txt",
+                      "sha1":  "a63da50166561c948dc39484f0d88990cdbe29a0",
+                      "size":  585,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/spark/tmp-client/about.txt",
+                      "sha1":  "a63da50166561c948dc39484f0d88990cdbe29a0",
+                      "size":  585,
+                      "mode":  "update"
+                  },
+                  {
                       "path":  "config/spell_engine/client.json5",
                       "sha1":  "4d06c2065ed119754b17f23c7adf71bb3aea4951",
                       "size":  863,
@@ -3085,6 +3103,12 @@
                       "path":  "config/starterkit/kits/inactive/Witch.txt",
                       "sha1":  "5dc7cf208fbc3909acd98f7e70e4efe7cf77f557",
                       "size":  1115,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/team_capes/client.json",
+                      "sha1":  "5e762336c84c221e1d08cc4e60f9e89e622d0cac",
+                      "size":  47,
                       "mode":  "update"
                   },
                   {
@@ -11423,8 +11447,8 @@
                   },
                   {
                       "path":  "config/xaero/minimap/server_profiles/default.cfg",
-                      "sha1":  "8efdb5a6c4f4f41a36b531d54592321012491fb2",
-                      "size":  75,
+                      "sha1":  "9e320dee130c36e60402672ebb114b5d24c0370c",
+                      "size":  99,
                       "mode":  "update"
                   },
                   {
