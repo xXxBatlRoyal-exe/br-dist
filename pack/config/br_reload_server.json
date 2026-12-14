@@ -1,7 +1,7 @@
 {
   "transfer_host": "localhost",
   "countdown_seconds": 5,
-  "freeze_while_preparing": true,
+  "freeze_while_preparing": false,
   "stop_old_server": true,
   "ready_timeout_seconds": 300,
   "prepare_command": [],

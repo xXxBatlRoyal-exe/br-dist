@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-13.1121",
+    "packVersion":  "2026-12-14.1938",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -87,6 +87,12 @@
                       "mode":  "sync"
                   },
                   {
+                      "path":  "mods/battlecore-4.2.0.jar",
+                      "sha1":  "2223635ef939d9c86c3bc573721492087857d222",
+                      "size":  282742,
+                      "mode":  "sync"
+                  },
+                  {
                       "path":  "mods/bettercombat-fabric-2.4.0+1.21.1.jar",
                       "sha1":  "38d1d1f22e9255092baf85abf93a3b9746fa6ed1",
                       "size":  930023,
@@ -148,8 +154,8 @@
                   },
                   {
                       "path":  "mods/br_reload_server-1.0.0.jar",
-                      "sha1":  "1e1813088db6712192572a8a10cb715092bc8b07",
-                      "size":  19943,
+                      "sha1":  "2a61fc17daac32ae110cf829447e341623c79dde",
+                      "size":  21604,
                       "mode":  "sync"
                   },
                   {
@@ -1199,8 +1205,8 @@
                   },
                   {
                       "path":  "config/br_reload_server.json",
-                      "sha1":  "3e312d8068d6c0ab21ff6acce226246800a196ee",
-                      "size":  202,
+                      "sha1":  "e7f0e88431d2152f39cad9161d6d6ab418c1e1af",
+                      "size":  203,
                       "mode":  "update"
                   },
                   {
@@ -1421,7 +1427,7 @@
                   },
                   {
                       "path":  "config/iris.properties",
-                      "sha1":  "6936ab5a8da56f703d215731365a3ab0f12c9c7a",
+                      "sha1":  "60c99cada9f9d717922eb31facac469286daec5f",
                       "size":  295,
                       "mode":  "update"
                   },
@@ -1463,7 +1469,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "04c078cc9810002b071241691a35248ace0d4bc3",
+                      "sha1":  "6df1b54b2d2cf68f6f6e1f45d729a2f9bf599387",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -2441,7 +2447,7 @@
                   },
                   {
                       "path":  "config/fabric/indigo-renderer.properties",
-                      "sha1":  "0ba5b6026eade8dedc25500141a77cd41108a67c",
+                      "sha1":  "1fdbc0ff2aec83891f30dc1072751f44b76c989e",
                       "size":  290,
                       "mode":  "update"
                   },
