@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-14.1938",
+    "packVersion":  "2026-12-14.1943",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -2501,8 +2501,8 @@
                   },
                   {
                       "path":  "config/fancymenu/customization/br_title_screen.txt",
-                      "sha1":  "bb7e413ff71bb3e1b54d0d94af93fdeb7d3c7790",
-                      "size":  3070,
+                      "sha1":  "5749191fd93da4ea002c9ac19d043749503b1960",
+                      "size":  3084,
                       "mode":  "update"
                   },
                   {
