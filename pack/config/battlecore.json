@@ -1,0 +1,13 @@
+{
+  "maxLives": 3,
+  "respawnDuration": 30,
+  "respawnEnemyExclusionRadius": 200,
+  "netherScale": 8.0,
+  "teamSpawnRadius": 350,
+  "compassMode": "AHEAD",
+  "compassUpdateTicks": 40,
+  "compassSectorDegrees": 22.5,
+  "compassDistanceStep": 100,
+  "compassHeatSeconds": 900,
+  "compassShowTeammates": true
+}

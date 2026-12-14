@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-14.1943",
+    "packVersion":  "2026-12-14.2002",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -1174,6 +1174,18 @@
                       "mode":  "update"
                   },
                   {
+                      "path":  "config/battlecore-teams.json",
+                      "sha1":  "c18c84f75e8ef3fbc683e0baf79197660fc4b2e7",
+                      "size":  225,
+                      "mode":  "update"
+                  },
+                  {
+                      "path":  "config/battlecore.json",
+                      "sha1":  "e74305ae89667c5f16a5426bd7407e7dcb921f5d",
+                      "size":  307,
+                      "mode":  "update"
+                  },
+                  {
                       "path":  "config/betterdungeons-fabric-1_21.toml",
                       "sha1":  "07c62f3883fd98b998a6a8f61408dfdc2ab136dc",
                       "size":  418,
@@ -1469,7 +1481,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "6df1b54b2d2cf68f6f6e1f45d729a2f9bf599387",
+                      "sha1":  "accbb98748b1dea4dda10fa5f91b5e5953df9ef1",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -11333,8 +11345,8 @@
                   },
                   {
                       "path":  "config/waila/waila_plugins.json5",
-                      "sha1":  "ef7a627794f4fb107e3d12cc0be996e955c99b03",
-                      "size":  19416,
+                      "sha1":  "9dd4347e76ef5f18ad623b782e8d04d8510bd6c1",
+                      "size":  11909,
                       "mode":  "update"
                   },
                   {
@@ -11503,9 +11515,9 @@
     "archives":  [
                      {
                          "path":  "resourcepacks/xXxBatlRoyal.exe textures",
-                         "sha1":  "10126937ea9bd771f5fe3559a167287f529c0b72",
-                         "size":  92172004,
-                         "content":  "994ecfef813704d650a8f017a232a2b5233b287c"
+                         "sha1":  "b6bf28da4eb114823ada71c66b6279a87d10ccb4",
+                         "size":  92172301,
+                         "content":  "6b1dcd7f97e6b22713a7eb2b5de3609baca9d2af"
                      }
                  ]
 }
