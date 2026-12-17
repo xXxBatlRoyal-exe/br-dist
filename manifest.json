@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-14.2002",
+    "packVersion":  "2026-12-17.2214",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -1062,18 +1062,6 @@
                       "path":  "mods/wthit-1.21.1-fabric-12.10.2.jar",
                       "sha1":  "a5ad5f3e839a399e5021a543b7aa3c02e462eee0",
                       "size":  876011,
-                      "mode":  "sync"
-                  },
-                  {
-                      "path":  "mods/xaerominimap-fabric-1.21.1-26.4.2.jar",
-                      "sha1":  "9293ef9b2626ae3180625c003290a838879cc0b4",
-                      "size":  2233608,
-                      "mode":  "sync"
-                  },
-                  {
-                      "path":  "mods/xaeroworldmap-fabric-1.21.1-1.45.0.jar",
-                      "sha1":  "ebcaef4da6bc5feab9af80d31223e1833960e71d",
-                      "size":  1451594,
                       "mode":  "sync"
                   },
                   {
