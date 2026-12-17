@@ -114,8 +114,8 @@ element {
   height = 28
   label = §l§6ИГРАТЬ
   hoverlabel = §l§e▶ ИГРАТЬ ◀
-  description = Зайти на сервер xXxBatlRoyal.exe
-  [executable_action_instance:br_play_join][action_type:joinserver] = 6.tcp.eu.ngrok.io:23507
+  description = Временно: открывает одиночную игру
+  [executable_action_instance:br_play_join][action_type:opengui] = select_world_screen
 }
 
 element {
