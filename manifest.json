@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-18.2006",
+    "packVersion":  "2026-12-18.2013",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -222,12 +222,6 @@
                       "path":  "mods/cloth-config-15.0.140-fabric.jar",
                       "sha1":  "5d82342a2df53fd6df712bfdd583a811572918a4",
                       "size":  1157166,
-                      "mode":  "sync"
-                  },
-                  {
-                      "path":  "mods/Cloudflared-fabric-21.1.3.jar",
-                      "sha1":  "a40dcd80a0ba10db4f9c8ae90835c03673ec5422",
-                      "size":  333795,
                       "mode":  "sync"
                   },
                   {
@@ -696,6 +690,12 @@
                       "path":  "mods/modelfix-1.21-1.6-fabric.jar",
                       "sha1":  "b8069f2a672abdea1112daa6d716a0e482cf61ea",
                       "size":  62761,
+                      "mode":  "sync"
+                  },
+                  {
+                      "path":  "mods/modflared-1.2.2+release.81.jar",
+                      "sha1":  "9785af70dd5d4fc2e857966e093c7abcfe88f9cc",
+                      "size":  72594,
                       "mode":  "sync"
                   },
                   {
@@ -1261,12 +1261,6 @@
                       "path":  "config/cinematic_respawn.properties",
                       "sha1":  "fb1137a7ea418c392cd3a3f9019b076f771bbc0b",
                       "size":  152,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/cloudflared.cfg",
-                      "sha1":  "c03d4c9f2fb28fb6939633c63ca457bed2a1ec37",
-                      "size":  187,
                       "mode":  "update"
                   },
                   {
