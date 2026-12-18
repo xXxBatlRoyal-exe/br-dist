@@ -106,7 +106,7 @@ any_rendering = true
 	#Default Value: 96
 	# Default: 96
 	# Range: > 0
-	max_render_distance = 96
+	max_render_distance = 32
 	#Offset in pixels on the vertical axis from default position.
 	#Default Value: 0
 	# Default: 0
@@ -114,7 +114,7 @@ any_rendering = true
 	offset_height = 0
 	#Show health bars from mobs obstructed by walls the player cannot see through, similar to the nameplates of other players.
 	#Default Value: true
-	behind_walls = true
+	behind_walls = false
 	#Allow rendering the mob display name above the health bar. This will replace the vanilla name plate rendering.
 	#Default Value: true
 	render_title_component = true

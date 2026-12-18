@@ -1,0 +1,26 @@
+{
+  "shaders": {
+    "bsl": "BSL",
+    "complementary": "EuphoriaPatches"
+  },
+  "profiles": {
+    "max": {
+      "title": "Максимум", "desc": ["Шейдеры, Distant Horizons,", "дальняя прорисовка и все эффекты."],
+      "shader": true, "dh": true, "dhDistance": 256,
+      "renderDistance": 10, "entityDistance": 1.0, "particles": 0, "graphics": 1,
+      "clouds": "fancy", "entityShadows": true, "biomeBlend": 3
+    },
+    "medium": {
+      "title": "Средний", "desc": ["Без шейдеров, но с Distant Horizons.", "Красиво вдаль и быстро вблизи."],
+      "shader": false, "dh": true, "dhDistance": 160,
+      "renderDistance": 10, "entityDistance": 1.0, "particles": 1, "graphics": 1,
+      "clouds": "fancy", "entityShadows": true, "biomeBlend": 2
+    },
+    "low": {
+      "title": "Низкий", "desc": ["Без шейдеров и Distant Horizons.", "Для слабых компьютеров."],
+      "shader": false, "dh": false, "dhDistance": 0,
+      "renderDistance": 8, "entityDistance": 0.75, "particles": 2, "graphics": 0,
+      "clouds": "off", "entityShadows": false, "biomeBlend": 0
+    }
+  }
+}
