@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-17.2219",
+    "packVersion":  "2026-12-18.1926",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -915,18 +915,6 @@
                       "mode":  "sync"
                   },
                   {
-                      "path":  "mods/sophisticatedbackpacks-1.21.1-3.23.4.3.106.jar",
-                      "sha1":  "fc6d87d9b902225790bdfbc45ba412e8572e593f",
-                      "size":  988478,
-                      "mode":  "sync"
-                  },
-                  {
-                      "path":  "mods/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
-                      "sha1":  "857b3862af8a55b635c2f3b03ad92b2e3f3dfdeb",
-                      "size":  2996065,
-                      "mode":  "sync"
-                  },
-                  {
                       "path":  "mods/spark-1.10.109-fabric.jar",
                       "sha1":  "eff42cbeee6fe9a7f3c57031c23200256366dcd1",
                       "size":  3609981,
@@ -1627,30 +1615,6 @@
                       "path":  "config/sodiumdynamiclights-client.toml",
                       "sha1":  "c87b96b22f6d455bcdd7b27b72cc30f0ba945ebf",
                       "size":  655,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/sophisticatedbackpacks-common.toml",
-                      "sha1":  "faab0a1537b5377ed89cf1a2f6e660116a15891b",
-                      "size":  118,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/sophisticatedbackpacks-server.toml",
-                      "sha1":  "617152f4a17683c647fb203caeaf33fd155a13c5",
-                      "size":  19155,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/sophisticatedcore-client.toml",
-                      "sha1":  "020f9b78b0db2eb49b3bff1517dcab3ce8c6faba",
-                      "size":  347,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/sophisticatedcore-common.toml",
-                      "sha1":  "f18557286f7d11324d6801d233e9495029e1bcb6",
-                      "size":  3407,
                       "mode":  "update"
                   },
                   {
@@ -3059,8 +3023,8 @@
                   },
                   {
                       "path":  "config/starterkit/kits/Default.txt",
-                      "sha1":  "8f4124170dfed108a904de040b15905fc8681bae",
-                      "size":  1927,
+                      "sha1":  "5054705dc64fe87b316b85989a43d274264b14c6",
+                      "size":  1881,
                       "mode":  "update"
                   },
                   {
