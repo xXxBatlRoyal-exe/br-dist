@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-18.2028",
+    "packVersion":  "2026-12-18.2030",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -672,6 +672,12 @@
                       "path":  "mods/loot_n_explore-1.0.22-1.21.1.jar",
                       "sha1":  "fa26bdd329092ed6ec981872e9d1df2b0b0bc553",
                       "size":  2024731,
+                      "mode":  "sync"
+                  },
+                  {
+                      "path":  "mods/mcwifipnp-1.9.0-1.21-fabric.jar",
+                      "sha1":  "71ef610d7e905dcd3737a8baa7a592b9cd7c180c",
+                      "size":  124782,
                       "mode":  "sync"
                   },
                   {
@@ -1499,7 +1505,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "5e56d529042e1d6ce0273961d15b54ef859edaf2",
+                      "sha1":  "38d7b7d5d5410dbe71813dea39afc1805a2cbcb0",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -2435,7 +2441,7 @@
                   },
                   {
                       "path":  "config/fabric/indigo-renderer.properties",
-                      "sha1":  "208e7d00d1c5064944eaa8f5cf38e960ecfc0b0d",
+                      "sha1":  "fe910c0c7c165831f1bac118e1d846fe38a2cdfc",
                       "size":  290,
                       "mode":  "update"
                   },
