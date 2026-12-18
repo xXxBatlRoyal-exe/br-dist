@@ -133,3 +133,18 @@ element {
   [executable_action_instance:br_sp_open][action_type:opengui] = select_world_screen
 }
 
+element {
+  element_type = custom_button
+  instance_identifier = br_multiplayer_button
+  custom_element_layer_name = Multiplayer (temporary, left of the T square)
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_options_button
+  x = -108
+  y = 0
+  width = 80
+  height = 20
+  label = Сетевая игра
+  description = Временная кнопка
+  [executable_action_instance:br_mp_open][action_type:opengui] = join_multiplayer_screen
+}
+

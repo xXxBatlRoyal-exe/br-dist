@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-18.1943",
+    "packVersion":  "2026-12-18.1946",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -1493,7 +1493,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "db171b15cdd8791c9e8e68137c944cd0a2524472",
+                      "sha1":  "05630f2250079893eb20e9a32d738919660f011c",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -2429,7 +2429,7 @@
                   },
                   {
                       "path":  "config/fabric/indigo-renderer.properties",
-                      "sha1":  "81646cf1d70ed325c9fc4ca7a1a2d1db3b68705b",
+                      "sha1":  "64d488cdf0660e6853d5e1ccaf6faeb5ee1c3cbd",
                       "size":  290,
                       "mode":  "update"
                   },
@@ -2483,8 +2483,8 @@
                   },
                   {
                       "path":  "config/fancymenu/customization/br_title_screen.txt",
-                      "sha1":  "25f1e24dc85a36816ec2ab496eddb05522b42979",
-                      "size":  3096,
+                      "sha1":  "c37fca1e4b6408ac42a9f0afdefc7e9215b8f17d",
+                      "size":  3559,
                       "mode":  "update"
                   },
                   {
@@ -2573,8 +2573,8 @@
                   },
                   {
                       "path":  "config/jei/ingredient-list-mod-sort-order.ini",
-                      "sha1":  "ccaee91c72043afd8b5752c73fe7cf529ca57abf",
-                      "size":  613,
+                      "sha1":  "c88837e65a6ae341edbcf8c01ec55f24b38c1cce",
+                      "size":  568,
                       "mode":  "update"
                   },
                   {
@@ -11303,8 +11303,8 @@
                   },
                   {
                       "path":  "config/waila/waila_plugins.json5",
-                      "sha1":  "9dd4347e76ef5f18ad623b782e8d04d8510bd6c1",
-                      "size":  11909,
+                      "sha1":  "ef7a627794f4fb107e3d12cc0be996e955c99b03",
+                      "size":  19416,
                       "mode":  "update"
                   },
                   {
