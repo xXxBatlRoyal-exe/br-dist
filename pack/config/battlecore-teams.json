@@ -1,6 +1,6 @@
 {
   "teams": [
-    { "id": "red",  "name": "Красные", "color": "RED",  "players": ["Masturbist","redwhy_","y3"] },
-    { "id": "blue", "name": "Синие",   "color": "BLUE", "players": ["npc1", "npc2"] }
+    { "id": "red",  "name": "Красные", "color": "RED",  "players": ["y1","y2","y3"] },
+    { "id": "blue", "name": "Синие",   "color": "BLUE", "players": ["g1"] }
   ]
 }

@@ -9,5 +9,6 @@
   "compassSectorDegrees": 22.5,
   "compassDistanceStep": 100,
   "compassHeatSeconds": 900,
-  "compassShowTeammates": true
+  "compassShowTeammates": true,
+  "upgradeChargeTicks": 40
 }

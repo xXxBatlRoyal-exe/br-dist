@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-18.1937",
+    "packVersion":  "2026-12-18.1942",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -88,8 +88,8 @@
                   },
                   {
                       "path":  "mods/battlecore-4.2.0.jar",
-                      "sha1":  "2223635ef939d9c86c3bc573721492087857d222",
-                      "size":  282742,
+                      "sha1":  "f808c68369f8a85d79dcecb1e3c1dc26c642b6f3",
+                      "size":  428508,
                       "mode":  "sync"
                   },
                   {
@@ -1174,15 +1174,15 @@
                       "mode":  "update"
                   },
                   {
-                      "path":  "config/battlecore-respawn-zones.example.json",
+                      "path":  "config/battlecore-respawn-zones.json",
                       "sha1":  "ccc5ee25203ae2ba215aa24ee59701a9cc72fe18",
                       "size":  164,
                       "mode":  "update"
                   },
                   {
                       "path":  "config/battlecore-teams.json",
-                      "sha1":  "c18c84f75e8ef3fbc683e0baf79197660fc4b2e7",
-                      "size":  225,
+                      "sha1":  "4c96b0fa5f4b4c12f52821053a0f33a508750478",
+                      "size":  196,
                       "mode":  "update"
                   },
                   {
@@ -1193,8 +1193,8 @@
                   },
                   {
                       "path":  "config/battlecore.json",
-                      "sha1":  "e74305ae89667c5f16a5426bd7407e7dcb921f5d",
-                      "size":  307,
+                      "sha1":  "631beeade23b18397c38f297a40174dc327c67ff",
+                      "size":  335,
                       "mode":  "update"
                   },
                   {
@@ -1493,7 +1493,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "f3b48e6aa013d8451836726de494612b64bae6c6",
+                      "sha1":  "26ee8ae52bf2f0123ac142e4465838b08d2b8f3c",
                       "size":  193,
                       "mode":  "update"
                   },
