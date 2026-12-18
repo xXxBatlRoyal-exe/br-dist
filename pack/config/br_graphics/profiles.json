@@ -19,7 +19,7 @@
     "low": {
       "title": "Низкий", "desc": ["Без шейдеров и Distant Horizons.", "Для слабых компьютеров."],
       "shader": false, "dh": false, "dhDistance": 0,
-      "renderDistance": 8, "entityDistance": 0.75, "particles": 2, "graphics": 0,
+      "renderDistance": 8, "entityDistance": 0.75, "particles": 2, "graphics": 1,
       "clouds": "off", "entityShadows": false, "biomeBlend": 0
     }
   }

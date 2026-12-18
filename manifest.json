@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-18.2013",
+    "packVersion":  "2026-12-18.2025",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -1499,7 +1499,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "2e90a24323d5884ca90cf7e0a4ac24bdba3d6d90",
+                      "sha1":  "5e56d529042e1d6ce0273961d15b54ef859edaf2",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -1847,7 +1847,7 @@
                   },
                   {
                       "path":  "config/br_graphics/profiles.json",
-                      "sha1":  "7262155d69ecf6493e62092afab7fa9e925a6655",
+                      "sha1":  "745fb5a14c3a0f32b84325a825e68eb220b74516",
                       "size":  1199,
                       "mode":  "update"
                   },
@@ -2435,7 +2435,7 @@
                   },
                   {
                       "path":  "config/fabric/indigo-renderer.properties",
-                      "sha1":  "e997cec8cad874d841171c47975ebaff6dbedacf",
+                      "sha1":  "208e7d00d1c5064944eaa8f5cf38e960ecfc0b0d",
                       "size":  290,
                       "mode":  "update"
                   },
@@ -11389,9 +11389,9 @@
     "archives":  [
                      {
                          "path":  "resourcepacks/xXxBatlRoyal.exe textures",
-                         "sha1":  "9c5c6d65dfa1bb558fb92c1c56e10f7d1b1485d5",
-                         "size":  92169935,
-                         "content":  "34816395e94f0f4779244e6cb4689d3fb66d2c4b"
+                         "sha1":  "71e008a095ab1862f2c6b958d432deb79f5ee709",
+                         "size":  92170307,
+                         "content":  "047c29f638da9addee962f71faa7a022fc1b7232"
                      }
                  ]
 }
