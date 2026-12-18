@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-18.2025",
+    "packVersion":  "2026-12-18.2028",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -3077,7 +3077,7 @@
                   },
                   {
                       "path":  "config/starterkit/kits/Default.txt",
-                      "sha1":  "6b88544bdc4bc0e9d8f0aedc35778ed1dfa6c0ab",
+                      "sha1":  "60ca22613b04da19545c927c4857cfdb63c35718",
                       "size":  1953,
                       "mode":  "update"
                   },
