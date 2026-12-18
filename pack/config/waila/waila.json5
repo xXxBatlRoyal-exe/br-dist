@@ -46,18 +46,18 @@
       align: {
         // Стандартное значение: [CENTER]
         // Доступные значения: [LEFT, CENTER, RIGHT]
-        x: "CENTER",
+        x: "RIGHT",
         // Стандартное значение: [TOP]
         // Доступные значения: [TOP, MIDDLE, BOTTOM]
-        y: "TOP"
+        y: "BOTTOM"
       },
       anchor: {
         // Стандартное значение: [CENTER]
         // Доступные значения: [LEFT, CENTER, RIGHT]
-        x: "CENTER",
+        x: "RIGHT",
         // Стандартное значение: [TOP]
         // Доступные значения: [TOP, MIDDLE, BOTTOM]
-        y: "TOP"
+        y: "BOTTOM"
       },
       // Смещение
       // Стандартное значение: [0]

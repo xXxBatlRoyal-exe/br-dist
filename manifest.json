@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-18.1952",
+    "packVersion":  "2026-12-18.1958",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -1433,8 +1433,8 @@
                   },
                   {
                       "path":  "config/healthbars-client.toml",
-                      "sha1":  "5e57208b90ca31171df28fe448999bbdb99f807d",
-                      "size":  10344,
+                      "sha1":  "5b873cb12722af5e8dc880383856c2e80dc6a7f6",
+                      "size":  11099,
                       "mode":  "update"
                   },
                   {
@@ -11303,8 +11303,8 @@
                   },
                   {
                       "path":  "config/waila/waila.json5",
-                      "sha1":  "6974a93ceb386d4870a8a7b12dba82ec0037aaca",
-                      "size":  6516,
+                      "sha1":  "9bc139fe0cd437ebcac4ed7adaacd8b2a37e8ab8",
+                      "size":  6520,
                       "mode":  "update"
                   },
                   {
