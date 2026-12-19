@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-19.1417",
+    "packVersion":  "2026-12-19.1418",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -11315,8 +11315,8 @@
                   },
                   {
                       "path":  "config/waila/waila_plugins.json5",
-                      "sha1":  "9dd4347e76ef5f18ad623b782e8d04d8510bd6c1",
-                      "size":  11909,
+                      "sha1":  "ef7a627794f4fb107e3d12cc0be996e955c99b03",
+                      "size":  19416,
                       "mode":  "update"
                   },
                   {
