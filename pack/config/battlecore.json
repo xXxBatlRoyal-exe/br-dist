@@ -10,5 +10,6 @@
   "compassDistanceStep": 100,
   "compassHeatSeconds": 900,
   "compassShowTeammates": true,
+  "compassSeenBySide": "RIGHT",
   "upgradeChargeTicks": 40
 }

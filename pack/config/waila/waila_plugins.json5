@@ -1,322 +1,322 @@
 {
   waila: {
-    // Отображать блоки
-    // Стандартное значение: [true]
+    // Show Blocks
+    // Default value: [true]
     show_blocks: true,
-    // Отображать жидкости
-    // Попытается отображать жидкости
-    // Стандартное значение: [false]
+    // Show Fluids
+    // Try to show fluids
+    // Default value: [false]
     show_fluids: false,
-    // Отображать сущности
-    // Стандартное значение: [true]
+    // Show Entities
+    // Default value: [true]
     show_entities: false,
-    // Отображать иконки
-    // Стандартное значение: [true]
+    // Show Icon
+    // Default value: [true]
     show_icon: true,
-    // Положение иконки
-    // Стандартное значение: [MIDDLE]
-    // Доступные значения: [TOP, MIDDLE, BOTTOM]
+    // Icon Position
+    // Default value: [MIDDLE]
+    // Available values: [TOP, MIDDLE, BOTTOM]
     icon_position: "MIDDLE",
-    // Отображать названия модов
-    // Стандартное значение: [true]
+    // Show Mod Names
+    // Default value: [true]
     show_mod_name: true,
-    // Отображать названия мода для предеметов
-    // Стандартное значение: [true]
+    // Show Item Mod Names
+    // Default value: [true]
     show_item_mod_name: true,
-    // Отображать названия из регистра
-    // Стандартное значение: [false]
+    // Show Registry Names
+    // Default value: [false]
     show_registry: false
   },
   minecraft: {
-    // Отображать позицию блока
-    // Стандартное значение: [false]
+    // Show Block Position
+    // Default value: [false]
     "block.position": false,
-    // Отображать состояние блока
-    // Стандартное значение: [false]
+    // Show Block State
+    // Default value: [false]
     "block.state": false,
-    // Отображать сущности предметов
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Item Entity
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "entity.item_entity": true,
-    // Отображать позицию сущности
-    // Стандартное значение: [false]
+    // Show Entity Position
+    // Default value: [false]
     "entity.position": false,
-    // Отображать очки жизни
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Health Points
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "entity.health": true,
-    // Отображать очки поглощения
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Absorption Health Points
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "entity.absorption": true,
-    // Отображать очки брони
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Armor Points
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "entity.armor": true,
-    // Компактный режим
-    // Отображать очки жизней и брони цифрами а не иконками
-    // Стандартное значение: [false]
+    // Compact Mode
+    // Show health and armor points in one line with a number instead of icon
+    // Default value: [false]
     "entity.compact": false,
-    // Максимум инокок на строку
-    // Количество иконок жизни и брони в строке перед началом следующей
-    // Стандартное значение: [25]
+    // Max Icon per Line
+    // The maximum count the health and armor icon before starting a new line
+    // Default value: [25]
     "entity.icon_per_line": 25,
-    // Максимум очков жизни для отображения
-    // Наибольшее число очков жизни для отображения в виде иконок, если у моба или игрока больше чем указано здесь, будут отображены цифры
-    // Стандартное значение: [100]
+    // Max Health Points to Draw
+    // The maximum health points that the icon will draw before forcing fraction view
+    // Default value: [100]
     "entity.long_health_max": 100,
-    // Максимум очков брони для отображения
-    // Наибольшее число очков брони для отображения в виде иконок, если у моба или игрока больше чем указано здесь, будут отображены цифры
-    // Стандартное значение: [100]
+    // Max Armor Points to Draw
+    // The maximum armor points that the icon will draw before forcing numeric view
+    // Default value: [100]
     "entity.long_armor_max": 100,
-    // Отображать владельца
-    // Только для лицензионных аккаунтов Minecraft
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Pet Owner
+    // Only available for registered Minecraft accounts
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "pet.owner": true,
-    // Скрыть если владелец неизвестен
-    // Стандартное значение: [false]
+    // Hide Unknown Owner
+    // Default value: [false]
     "pet.hide_unknown_owner": false,
-    // Отображать силу прыжка лошади
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Horse Jump Height
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "horse.jump_height": true,
-    // Отображать скорость лошади
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Horse Speed
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "horse.speed": true,
-    // Показывать характер панд
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Panda Genes
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "panda.genes": true,
-    // Отображать координаты улья
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Beehive Position
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "bee.hive_pos": true,
-    // Отображать уровень мёда
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Beehive Honey Level
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "bee.hive_honey_level": true,
-    // Отображать количество пчел в улье и пасеке
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Beehive Occupants
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "bee.hive_occupants": true,
-    // Показать эффекты маяков
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Beacon Effects
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "effect.beacon": true,
-    // Показать эффекты мобов
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Mob Effects
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "effect.mob": true,
-    // Показать скрытые эффекты мобов
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [false]
+    // Show Hidden Mob Effects
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [false]
     "effect.hidden_mob": false,
-    // Отображать играющую пластинку
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Active Record
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "jukebox.record": true,
-    // Отображать таймер роста мобов
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Grow Up Timer
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "timer.grow": true,
-    // Отображать таймер размножения
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Breed Cooldown
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "timer.breed": true,
-    // Скрывать невидимые сущности
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Hide Invisible Entities
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "override.invisible_entity": true,
-    // Отображать сундук-ловушку как обычный сундук
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Trapped Chest as Regular Chest
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "override.trapped_chest": true,
-    // Отображать рыхлый снег как обычный
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Powder Snow as Regular Snow
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "override.powder_snow": true,
-    // Отображать заражённые блоки как обычные
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Infested Block as Regular Block
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "override.infested": true,
-    // Скрыть транспорт
-    // Скрывать вагонетки, лошадей и прочие сущности, если игрок сидит на них
-    // Стандартное значение: [true]
+    // Hide Mounted Vehicle
+    // Hide minecart, horse, and other mountable entities when mounted by the player
+    // Default value: [true]
     "override.vehicle": true,
-    // Показывать прогресс ломания
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Breaking Progress
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "breaking_progress.enabled": true,
-    // Цвет индикатора ломания
-    // Стандартное значение: [-1426063361]
+    // Breaking Progress Color
+    // Default value: [-1426063361]
     "breaking_progress.color": -1426063361,
-    // Только снизу
-    // Стандартное значение: [false]
+    // Bottom Only
+    // Default value: [false]
     "breaking_progress.bottom_only": false,
-    // Отображать тип спаунера
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Spawner Type
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "spawner.type": true,
-    // Отображать зрелость урожая
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Crop Progress
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "plant.crop_progress": true,
-    // Отображать возможность роста культур
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Crop Growability
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "plant.crop_growable": true,
-    // Отображать возможность роста деревьев
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Tree Growability
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "plant.tree_growable": true,
-    // Отображать положение рычага
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Lever State
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "redstone.lever": true,
-    // Отображать задержку повторителя
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Repeater Delay
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "redstone.repeater": true,
-    // Отображать режим компаратора
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Comparator Mode
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "redstone.comparator": true,
-    // Отображать уровень сигнала
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Power Level
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "redstone.level": true,
-    // Отображать уровень компоста
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Composter Level
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "level.composter": true,
-    // Отображать инструмент и ноту
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Instrument and Note
+    // This value will get merged with the value from the server
+    // Default value: [true]
     "note_block.type": true,
-    // Режим отображения нот
-    // Стандартное значение: [SHARP]
-    // Доступные значения: [SHARP, FLAT]
+    // Note Display Mode
+    // Default value: [SHARP]
+    // Available values: [SHARP, FLAT]
     "note_block.note": "SHARP",
-    // Число
-    // Стандартное значение: [false]
+    // Show Integer Level Value
+    // Default value: [false]
     "note_block.int_value": false,
-    // Показывать число книг на полке
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Chiseled Bookshelf Books
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "book.bookshelf": true,
-    // Показать книги на столе библиотекаря
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Lectern Books
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "book.lectern": true,
-    // Отображение зачарований
-    // Стандартное значение: [CYCLE]
-    // Доступные значения: [SEPARATE, COMBINED, CYCLE, DISABLED]
+    // Enchantment Display Mode
+    // Default value: [CYCLE]
+    // Available values: [SEPARATE, COMBINED, CYCLE, DISABLED]
     "book.enchantment": "CYCLE",
-    // Время цикла (в миллисекундах)
-    // Стандартное значение: [500]
+    // Enchantment Cycle Timing (Milliseconds)
+    // Default value: [500]
     "book.enchantment_cycle_timing": 500,
-    // Информация о книге
-    // Стандартное значение: [true]
+    // Show Book Details
+    // Default value: [true]
     "book.details": true
   },
   harvest: {
-    // Отображать информацию для добычи
-    // Это значение будет заменено значением с сервера
-    // Стандартное значение: [true]
+    // Show Harvestability
+    // This value will get merged with the value from the server
+    // Default value: [true]
     enabled: true,
-    // Режим отображения
-    // Стандартное значение: [MODERN]
-    // Доступные значения: [MODERN, CLASSIC, CLASSIC_MINIMAL]
+    // Display Mode
+    // Default value: [MODERN]
+    // Available values: [MODERN, CLASSIC, CLASSIC_MINIMAL]
     display_mode: "MODERN",
-    // Отображать в творческом режиме
-    // Стандартное значение: [false]
+    // Show on Creative
+    // Default value: [false]
     creative: false
   },
   wailax: {
-    // Энергия блоков
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Block Energy
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "energy.enabled_block": true,
-    // Энергию сущностей
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Entity Energy
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "energy.enabled_entity": true,
-    // Черный список
-    // Для настройки параметров откройте следующий файл
+    // Energy Blacklist
+    // Custom config, open the following file
     // extra\energy_blacklist.json5
     "energy.blacklist": null,
-    // Жидкости в блоках
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Block Fluid Contents
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "fluid.enabled_block": true,
-    // Жидкости в сущностях
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Entity Fluid Contents
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "fluid.enabled_entity": true,
-    // Единицы измерения
-    // Стандартное значение: [MILLIBUCKETS]
-    // Доступные значения: [MILLIBUCKETS, DROPLETS]
+    // Display Unit
+    // Default value: [MILLIBUCKETS]
+    // Available values: [MILLIBUCKETS, DROPLETS]
     "fluid.display_unit": "MILLIBUCKETS",
-    // Черный список
-    // Для настройки параметров откройте следующий файл
+    // Fluid Contents Blacklist
+    // Custom config, open the following file
     // extra\fluid_blacklist.json5
     "fluid.blacklist": null,
-    // Содержание блоков
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Block Item Contents
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "item.enabled_block": true,
-    // Содержимое сущностей
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Entity Item Contents
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "item.enabled_entity": true,
-    // Синхронизировать NBT данные
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Sync NBT Data
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "item.nbt": true,
-    // Режим отображения
-    // Сетка: отображение подобно интерфейсу контейнера
-    // Список: отображение в виде списка
-    // Динамически: до заданной высоты отображение в виде сетки, дальше, в виде списка
-    // Стандартное значение: [DYNAMIC]
-    // Доступные значения: [GRID, LIST, DYNAMIC]
+    // Display Mode
+    // Grid: show as a grid, like how the inventory works
+    // List: show as a vertical list with inline name
+    // Dynamic: switch from list to grid when max height exceeded
+    // Default value: [DYNAMIC]
+    // Available values: [GRID, LIST, DYNAMIC]
     "item.display_mode": "DYNAMIC",
-    // Максимальная высота
-    // Стандартное значение: [3]
+    // Max Height
+    // Default value: [3]
     "item.max_height": 3,
-    // Сортировать по количеству
-    // Стандартное значение: [true]
+    // Sort by Count
+    // Default value: [true]
     "item.sort_by_count": true,
-    // Масштабирование в режиме сетки
-    // Стандартное значение: [1.0]
+    // Grid Mode Scale
+    // Default value: [1.0]
     "item.grid_mode_scale": 1.0,
-    // Черный список
-    // Для настройки параметров откройте следующий файл
+    // Item Contents Blacklist
+    // Custom config, open the following file
     // extra\item_blacklist.json5
     "item.blacklist": null,
-    // Процесс крафта блоков
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Block Crafting Progress
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "progress.enabled_block": true,
-    // Процесс крафта сущностей
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Entity Crafting Progress
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "progress.enabled_entity": true,
-    // Показать оставшееся время
-    // Требует установленного WTHIT на сервере, иначе, будет заблокировано на [false]
-    // Стандартное значение: [true]
+    // Show Estimated Time
+    // Require server to have WTHIT installed, if not, will be locked to [false]
+    // Default value: [true]
     "progress.time": true,
-    // Заменить подсказку предмета
-    // Заменяет подсказку, если рецепт имеет предметный вход и/или выход. Если отключено и отсуствует предметный вход и /или выход, отображается только полоса прогресса
-    // Стандартное значение: [false]
+    // Replace Item Tooltip
+    // If enabled, replace item tooltip when the recipe has item input and/or output. If not enabled or no item input and output, only shows a progress bar.
+    // Default value: [false]
     "progress.replace_items": false,
-    // Высота полосы прогресса
-    // Применимо только если используется полоса прогресса, а не стрелка
-    // Стандартное значение: [1]
+    // Progress Bar Height
+    // Only for when it shown as a bar and not an arrow
+    // Default value: [1]
     "progress.height": 1,
-    // Черный список
-    // Для настройки параметров откройте следующий файл
+    // Crafting Progress Blacklist
+    // Custom config, open the following file
     // extra\progress_blacklist.json5
     "progress.blacklist": null
   }
