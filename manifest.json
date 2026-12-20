@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-20.1123",
+    "packVersion":  "2026-12-20.1131",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -82,8 +82,8 @@
                   },
                   {
                       "path":  "mods/battlecore-4.2.0.jar",
-                      "sha1":  "84e1d9a696eec1a6199bbf5ff2e1a0878bbd96df",
-                      "size":  514014,
+                      "sha1":  "b3ca55c4794d4159c08c40572e4acd9e12dc4735",
+                      "size":  518454,
                       "mode":  "sync"
                   },
                   {
@@ -156,6 +156,12 @@
                       "path":  "mods/br_reload_server-1.0.0.jar",
                       "sha1":  "2a61fc17daac32ae110cf829447e341623c79dde",
                       "size":  21604,
+                      "mode":  "sync"
+                  },
+                  {
+                      "path":  "mods/br_replay-0.1.0.jar",
+                      "sha1":  "6702c4cde567726cd5b9170c01e93c1326b39491",
+                      "size":  99154,
                       "mode":  "sync"
                   },
                   {
