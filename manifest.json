@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-20.1104",
+    "packVersion":  "2026-12-20.1123",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -433,6 +433,13 @@
                       "sha1":  "9c4bf4fc3292d627fe0eff85a96672a15f27338c",
                       "size":  58822,
                       "mode":  "sync"
+                  },
+                  {
+                      "path":  "mods/Flashback-0.39.10-for-MC1.21.1.jar",
+                      "sha1":  "3705800d44eddbb417d8ca741116883525fbb3b2",
+                      "size":  210786498,
+                      "mode":  "sync",
+                      "parts":  3
                   },
                   {
                       "path":  "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
@@ -11345,8 +11352,5 @@
                          "size":  92170307,
                          "content":  "047c29f638da9addee962f71faa7a022fc1b7232"
                      }
-                 ],
-    "external":  [
-
                  ]
 }
