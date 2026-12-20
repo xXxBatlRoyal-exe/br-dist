@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-20.1311",
+    "packVersion":  "2026-12-20.1600",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -160,8 +160,8 @@
                   },
                   {
                       "path":  "mods/br_replay-0.1.0.jar",
-                      "sha1":  "6702c4cde567726cd5b9170c01e93c1326b39491",
-                      "size":  99154,
+                      "sha1":  "6e7db42e92666ce744f23ca8c1e47d727398ee63",
+                      "size":  103842,
                       "mode":  "sync"
                   },
                   {
@@ -1188,8 +1188,8 @@
                   },
                   {
                       "path":  "config/battlecore-teams.json",
-                      "sha1":  "45bfae3d8becea0affa97e7d5b968033bee0be00",
-                      "size":  951,
+                      "sha1":  "c49aa3a8f8c631cf03831a6028e61e262a78d1f8",
+                      "size":  885,
                       "mode":  "update"
                   },
                   {
@@ -1494,7 +1494,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "a5f2c672b13922f3dde2a09b629809dfda76aa67",
+                      "sha1":  "a1d0bb151887096b649629889b512efcf6865ae3",
                       "size":  193,
                       "mode":  "update"
                   },
