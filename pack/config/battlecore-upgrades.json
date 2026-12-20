@@ -1,131 +1,671 @@
 {
-  "_readme": [
-    "Сетка улучшений команды. Узел можно взять, только если взят любой из его requires; пусто - корень ветви.",
-    "kind: NORMAL | NOTABLE | KEYSTONE (размер кольца и вес по умолчанию 10/4/1). ranks - сколько раз узел берётся.",
-    "name/description: строка или карта код_языка -> текст. x,y - место на схеме (пиксели GUI от центра); без них узел раскладывается сам.",
-    "attributes: add - очки; percent:true - число уже в процентах; relative:true - доля ванильной базы атрибута.",
-    "Атрибуты модов, которых нет на сервере, пропускаются тихо. Сопротивления по школам Spell Engine на 1.21.1",
-    "не регистрирует - только resistance.generic; если мод контента их даёт, допишите их id сюда.",
-    "Ванильные атрибуты названы как в 1.21.1: minecraft:generic.armor, minecraft:generic.max_health, minecraft:player.entity_interaction_range; полный список даёт /attribute на сервере."
-  ],
-  "offers": 2,
-  "nodes": [
-    {"id": "health", "kind": "NORMAL", "icon": "minecraft:golden_apple", "x": 0, "y": -70, "ranks": 2,
-     "name": {"ru_ru": "Крепкое сердце", "en_us": "Stout Heart"},
-     "attributes": [{"id": "minecraft:generic.max_health", "add": 4.0}]},
-
-    {"id": "vigor", "kind": "NORMAL", "icon": "minecraft:apple", "x": 25, "y": -115, "requires": ["health"],
-     "name": {"ru_ru": "Здоровяк", "en_us": "Hardy"},
-     "attributes": [{"id": "minecraft:generic.max_health", "add": 6.0}]},
-
-    {"id": "regen", "kind": "NOTABLE", "icon": "minecraft:glistering_melon_slice", "x": -25, "y": -115, "requires": ["health"],
-     "name": {"ru_ru": "Живучесть", "en_us": "Tenacity"},
-     "description": {"ru_ru": "Раны затягиваются сами.", "en_us": "Wounds close on their own."},
-     "effects": [{"id": "minecraft:regeneration", "amplifier": 0}]},
-
-    {"id": "second_wind", "kind": "KEYSTONE", "icon": "minecraft:totem_of_undying", "x": 0, "y": -166, "requires": ["regen", "vigor"],
-     "name": {"ru_ru": "Второе дыхание", "en_us": "Second Wind"},
-     "description": {"ru_ru": "Сердца не кончаются.", "en_us": "The hearts do not run out."},
-     "attributes": [{"id": "minecraft:generic.max_health", "add": 8.0}],
-     "effects": [{"id": "minecraft:regeneration", "amplifier": 0}]},
-
-    {"id": "armor", "kind": "NORMAL", "icon": "minecraft:iron_chestplate", "x": 61, "y": -35, "ranks": 3,
-     "name": {"ru_ru": "Броня", "en_us": "Armor"},
-     "attributes": [{"id": "minecraft:generic.armor", "add": 2.0}]},
-
-    {"id": "toughness", "kind": "NORMAL", "icon": "minecraft:diamond_chestplate", "x": 69, "y": -95, "ranks": 2, "requires": ["armor"],
-     "name": {"ru_ru": "Крепость брони", "en_us": "Armor Toughness"},
-     "attributes": [{"id": "minecraft:generic.armor_toughness", "add": 1.0}]},
-
-    {"id": "knockback", "kind": "NORMAL", "icon": "minecraft:anvil", "x": 102, "y": -59, "requires": ["armor"],
-     "name": {"ru_ru": "Вбитый в землю", "en_us": "Rooted"},
-     "attributes": [{"id": "minecraft:generic.knockback_resistance", "add": 0.5}]},
-
-    {"id": "fireproof", "kind": "NORMAL", "icon": "minecraft:magma_block", "x": 117, "y": -10, "requires": ["armor"],
-     "name": {"ru_ru": "Негорючий", "en_us": "Fireproof"},
-     "attributes": [{"id": "minecraft:generic.burning_time", "add": -0.5, "relative": true}]},
-
-    {"id": "stone_skin", "kind": "KEYSTONE", "icon": "minecraft:netherite_chestplate", "x": 144, "y": -83, "requires": ["toughness", "knockback", "fireproof"],
-     "name": {"ru_ru": "Каменная кожа", "en_us": "Stone Skin"},
-     "description": {"ru_ru": "Любой урон слабее на пятую часть.", "en_us": "Every hit loses a fifth."},
-     "effects": [{"id": "minecraft:resistance", "amplifier": 0}]},
-
-    {"id": "speed", "kind": "NORMAL", "icon": "minecraft:sugar", "x": 61, "y": 35, "ranks": 2,
-     "name": {"ru_ru": "Лёгкий шаг", "en_us": "Light Step"},
-     "attributes": [{"id": "minecraft:generic.movement_speed", "add": 0.10, "relative": true}]},
-
-    {"id": "jump", "kind": "NORMAL", "icon": "minecraft:rabbit_foot", "x": 112, "y": 36, "requires": ["speed"],
-     "name": {"ru_ru": "Пружина", "en_us": "Spring"},
-     "attributes": [{"id": "minecraft:generic.jump_strength", "add": 0.25, "relative": true}]},
-
-    {"id": "step", "kind": "NORMAL", "icon": "minecraft:leather_boots", "x": 88, "y": 79, "requires": ["speed"],
-     "name": {"ru_ru": "Ступень", "en_us": "Strider"},
-     "attributes": [{"id": "minecraft:generic.step_height", "add": 0.5}]},
-
-    {"id": "swim", "kind": "NORMAL", "icon": "minecraft:cod", "x": 69, "y": 95, "requires": ["speed"],
-     "name": {"ru_ru": "Рыба в воде", "en_us": "Fish in Water"},
-     "attributes": [{"id": "minecraft:generic.water_movement_efficiency", "add": 0.5, "relative": true}]},
-
-    {"id": "cat", "kind": "KEYSTONE", "icon": "minecraft:string", "x": 144, "y": 83, "requires": ["jump", "step", "swim"],
-     "name": {"ru_ru": "Кошка", "en_us": "Cat"},
-     "description": {"ru_ru": "Приземляется на лапы.", "en_us": "Always lands on its feet."},
-     "attributes": [
-       {"id": "minecraft:generic.fall_damage_multiplier", "add": -0.5, "relative": true},
-       {"id": "minecraft:generic.safe_fall_distance", "add": 3.0}
-     ]},
-
-    {"id": "night_vision", "kind": "NORMAL", "icon": "minecraft:golden_carrot", "x": 0, "y": 70,
-     "name": {"ru_ru": "Ночное зрение", "en_us": "Night Vision"},
-     "effects": [{"id": "minecraft:night_vision", "amplifier": 0}]},
-
-    {"id": "water_breathing", "kind": "NORMAL", "icon": "minecraft:pufferfish", "x": -25, "y": 115, "requires": ["night_vision"],
-     "name": {"ru_ru": "Жабры", "en_us": "Gills"},
-     "effects": [{"id": "minecraft:water_breathing", "amplifier": 0}]},
-
-    {"id": "haste", "kind": "NORMAL", "icon": "minecraft:golden_pickaxe", "x": 25, "y": 115, "ranks": 2, "requires": ["night_vision"],
-     "name": {"ru_ru": "Быстрые руки", "en_us": "Quick Hands"},
-     "effects": [{"id": "minecraft:haste", "amplifier": 0}]},
-
-    {"id": "fire_resistance", "kind": "NOTABLE", "icon": "minecraft:magma_cream", "x": 0, "y": 166, "requires": ["water_breathing", "haste"],
-     "name": {"ru_ru": "Огнестойкость", "en_us": "Fire Resistance"},
-     "effects": [{"id": "minecraft:fire_resistance", "amplifier": 0}]},
-
-    {"id": "luck", "kind": "NORMAL", "icon": "minecraft:emerald", "x": 68, "y": 152, "requires": ["haste"],
-     "name": {"ru_ru": "Везение", "en_us": "Fortune"},
-     "attributes": [{"id": "minecraft:generic.luck", "add": 1.0}]},
-
-    {"id": "ward", "kind": "NORMAL", "icon": "minecraft:amethyst_shard", "x": -61, "y": 35, "ranks": 3,
-     "name": {"ru_ru": "Магическая стойкость", "en_us": "Magic Ward"},
-     "description": {"ru_ru": "Ослабляет урон всех школ магии.", "en_us": "Weakens the damage of every school of magic."},
-     "attributes": [{"id": "spell_power:resistance.generic", "add": 4.0}]},
-
-    {"id": "evasion", "kind": "NORMAL", "icon": "minecraft:phantom_membrane", "x": -112, "y": 36, "ranks": 2, "requires": ["ward"],
-     "name": {"ru_ru": "Уклонение", "en_us": "Evasion"},
-     "attributes": [{"id": "spell_engine:evasion_chance", "add": 5.0, "percent": true}]},
-
-    {"id": "spell_shield", "kind": "NOTABLE", "icon": "minecraft:shield", "x": -88, "y": 79, "requires": ["ward"],
-     "name": {"ru_ru": "Щит от чар", "en_us": "Ward Against Charms"},
-     "attributes": [{"id": "spell_engine:damage_taken", "add": -8.0, "percent": true}]},
-
-    {"id": "life_force", "kind": "NOTABLE", "icon": "minecraft:honey_bottle", "x": -144, "y": 83, "requires": ["evasion", "spell_shield"],
-     "name": {"ru_ru": "Сила жизни", "en_us": "Life Force"},
-     "attributes": [{"id": "spell_engine:healing_taken", "add": 15.0, "percent": true}]},
-
-    {"id": "damage", "kind": "NORMAL", "icon": "minecraft:iron_sword", "x": -61, "y": -35, "ranks": 2,
-     "name": {"ru_ru": "Тяжёлая рука", "en_us": "Heavy Hand"},
-     "attributes": [{"id": "minecraft:generic.attack_damage", "add": 1.0}]},
-
-    {"id": "flurry", "kind": "NORMAL", "icon": "minecraft:diamond_sword", "x": -88, "y": -79, "requires": ["damage"],
-     "name": {"ru_ru": "Шквал", "en_us": "Flurry"},
-     "attributes": [{"id": "minecraft:generic.attack_speed", "add": 0.10, "relative": true}]},
-
-    {"id": "reach", "kind": "NORMAL", "icon": "minecraft:fishing_rod", "x": -112, "y": -36, "requires": ["damage"],
-     "name": {"ru_ru": "Длинные руки", "en_us": "Long Arms"},
-     "attributes": [{"id": "minecraft:player.entity_interaction_range", "add": 0.5}]},
-
-    {"id": "fury", "kind": "KEYSTONE", "icon": "minecraft:blaze_powder", "x": -144, "y": -83, "requires": ["flurry", "reach"],
-     "name": {"ru_ru": "Ярость", "en_us": "Fury"},
-     "description": {"ru_ru": "Удары тяжелее.", "en_us": "Hits land harder."},
-     "effects": [{"id": "minecraft:strength", "amplifier": 0}]}
-  ]
+    "_readme":  [
+                    "Сетка улучшений команды. Узел можно взять, только если взят любой из его requires; пусто - корень ветви.",
+                    "kind: NORMAL | NOTABLE | KEYSTONE (размер кольца и вес по умолчанию 10/4/1). ranks - сколько раз узел берётся.",
+                    "name/description: строка или карта код_языка -\u003e текст. x,y - место на схеме (пиксели GUI от центра); без них узел раскладывается сам.",
+                    "attributes: add - очки; percent:true - число уже в процентах; relative:true - доля ванильной базы атрибута.",
+                    "Атрибуты модов, которых нет на сервере, пропускаются тихо. Сопротивления по школам Spell Engine на 1.21.1",
+                    "не регистрирует - только resistance.generic; если мод контента их даёт, допишите их id сюда.",
+                    "Ванильные атрибуты названы как в 1.21.1: minecraft:generic.armor, minecraft:generic.max_health, minecraft:player.entity_interaction_range; полный список даёт /attribute на сервере."
+                ],
+    "offers":  2,
+    "nodes":  [
+                  {
+                      "id":  "zeal",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:iron_sword",
+                      "x":  0,
+                      "y":  -70,
+                      "ranks":  2,
+                      "name":  {
+                                   "ru_ru":  "Азарт",
+                                   "en_us":  "Zeal"
+                               },
+                      "description":  {
+                                          "ru_ru":  "Урон мечом, луком и магией.",
+                                          "en_us":  "Melee, ranged and spell damage."
+                                      },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.attack_damage",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "ranged_weapon:damage",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:arcane",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:fire",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:frost",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:healing",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:lightning",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:soul",
+                                             "add":  1
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "damage",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:diamond_sword",
+                      "x":  -32,
+                      "y":  -120,
+                      "requires":  [
+                                       "zeal"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Тяжёлая рука",
+                                   "en_us":  "Heavy Hand"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.attack_damage",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "ranged_weapon:damage",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:arcane",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:fire",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:frost",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:healing",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:lightning",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:soul",
+                                             "add":  1
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "whetstone",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:flint",
+                      "x":  -32,
+                      "y":  -170,
+                      "requires":  [
+                                       "damage"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Заточка",
+                                   "en_us":  "Whetstone"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.attack_damage",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "ranged_weapon:damage",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:arcane",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:fire",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:frost",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:healing",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:lightning",
+                                             "add":  1
+                                         },
+                                         {
+                                             "id":  "spell_power:soul",
+                                             "add":  1
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "glass_cannon",
+                      "kind":  "KEYSTONE",
+                      "icon":  "minecraft:tnt",
+                      "x":  -32,
+                      "y":  -220,
+                      "requires":  [
+                                       "whetstone"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Стеклянная пушка",
+                                   "en_us":  "Glass Cannon"
+                               },
+                      "description":  {
+                                          "ru_ru":  "Бьёт страшно, держит плохо.",
+                                          "en_us":  "Hits hard, breaks easily."
+                                      },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.attack_damage",
+                                             "add":  3
+                                         },
+                                         {
+                                             "id":  "ranged_weapon:damage",
+                                             "add":  3
+                                         },
+                                         {
+                                             "id":  "spell_power:arcane",
+                                             "add":  3
+                                         },
+                                         {
+                                             "id":  "spell_power:fire",
+                                             "add":  3
+                                         },
+                                         {
+                                             "id":  "spell_power:frost",
+                                             "add":  3
+                                         },
+                                         {
+                                             "id":  "spell_power:healing",
+                                             "add":  3
+                                         },
+                                         {
+                                             "id":  "spell_power:lightning",
+                                             "add":  3
+                                         },
+                                         {
+                                             "id":  "spell_power:soul",
+                                             "add":  3
+                                         },
+                                         {
+                                             "id":  "minecraft:generic.max_health",
+                                             "add":  -6
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "flurry",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:feather",
+                      "x":  32,
+                      "y":  -120,
+                      "requires":  [
+                                       "zeal"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Шквал",
+                                   "en_us":  "Flurry"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.attack_speed",
+                                             "add":  0.05
+                                         },
+                                         {
+                                             "id":  "ranged_weapon:haste",
+                                             "add":  3,
+                                             "percent":  true
+                                         },
+                                         {
+                                             "id":  "spell_power:haste",
+                                             "add":  3,
+                                             "percent":  true
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "momentum",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:wind_charge",
+                      "x":  32,
+                      "y":  -170,
+                      "requires":  [
+                                       "flurry"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Разгон",
+                                   "en_us":  "Momentum"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.attack_speed",
+                                             "add":  0.05
+                                         },
+                                         {
+                                             "id":  "ranged_weapon:haste",
+                                             "add":  3,
+                                             "percent":  true
+                                         },
+                                         {
+                                             "id":  "spell_power:haste",
+                                             "add":  3,
+                                             "percent":  true
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "berserk",
+                      "kind":  "KEYSTONE",
+                      "icon":  "minecraft:blaze_powder",
+                      "x":  32,
+                      "y":  -220,
+                      "requires":  [
+                                       "momentum"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Берсерк",
+                                   "en_us":  "Berserk"
+                               },
+                      "description":  {
+                                          "ru_ru":  "Быстрее, но без защиты.",
+                                          "en_us":  "Faster, but exposed."
+                                      },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.attack_speed",
+                                             "add":  0.13
+                                         },
+                                         {
+                                             "id":  "ranged_weapon:haste",
+                                             "add":  8,
+                                             "percent":  true
+                                         },
+                                         {
+                                             "id":  "spell_power:haste",
+                                             "add":  8,
+                                             "percent":  true
+                                         },
+                                         {
+                                             "id":  "minecraft:generic.armor",
+                                             "add":  -4
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "health",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:golden_apple",
+                      "x":  -70,
+                      "y":  0,
+                      "ranks":  2,
+                      "name":  {
+                                   "ru_ru":  "Крепкое сердце",
+                                   "en_us":  "Stout Heart"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.max_health",
+                                             "add":  4
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "armor",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:iron_chestplate",
+                      "x":  -120,
+                      "y":  -32,
+                      "requires":  [
+                                       "health"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Броня",
+                                   "en_us":  "Armor"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.armor",
+                                             "add":  2
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "knockback",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:anvil",
+                      "x":  -170,
+                      "y":  -32,
+                      "requires":  [
+                                       "armor"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Вбитый в землю",
+                                   "en_us":  "Rooted"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.knockback_resistance",
+                                             "add":  0.5
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "vigor",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:apple",
+                      "x":  -120,
+                      "y":  32,
+                      "requires":  [
+                                       "health"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Здоровяк",
+                                   "en_us":  "Hardy"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.max_health",
+                                             "add":  4
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "life_force",
+                      "kind":  "NOTABLE",
+                      "icon":  "minecraft:honey_bottle",
+                      "x":  -170,
+                      "y":  32,
+                      "requires":  [
+                                       "vigor"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Сила жизни",
+                                   "en_us":  "Life Force"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "spell_engine:healing_taken",
+                                             "add":  15,
+                                             "percent":  true
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "stone_skin",
+                      "kind":  "KEYSTONE",
+                      "icon":  "minecraft:netherite_chestplate",
+                      "x":  -220,
+                      "y":  0,
+                      "requires":  [
+                                       "knockback",
+                                       "life_force"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Каменная кожа",
+                                   "en_us":  "Stone Skin"
+                               },
+                      "description":  {
+                                          "ru_ru":  "Урон слабее на пятую часть, шаг тяжелее.",
+                                          "en_us":  "Hits lose a fifth, steps get heavier."
+                                      },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.movement_speed",
+                                             "add":  -0.1,
+                                             "relative":  true
+                                         }
+                                     ],
+                      "effects":  [
+                                      {
+                                          "id":  "minecraft:resistance",
+                                          "amplifier":  0
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "speed",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:sugar",
+                      "x":  70,
+                      "y":  0,
+                      "ranks":  2,
+                      "name":  {
+                                   "ru_ru":  "Лёгкий шаг",
+                                   "en_us":  "Light Step"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.movement_speed",
+                                             "add":  0.07,
+                                             "relative":  true
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "jump",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:rabbit_foot",
+                      "x":  120,
+                      "y":  -32,
+                      "requires":  [
+                                       "speed"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Пружина",
+                                   "en_us":  "Spring"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.jump_strength",
+                                             "add":  0.25,
+                                             "relative":  true
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "step",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:leather_boots",
+                      "x":  170,
+                      "y":  -32,
+                      "requires":  [
+                                       "jump"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Ступень",
+                                   "en_us":  "Strider"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.step_height",
+                                             "add":  0.5
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "cat",
+                      "kind":  "KEYSTONE",
+                      "icon":  "minecraft:string",
+                      "x":  220,
+                      "y":  -32,
+                      "requires":  [
+                                       "step"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Кошка",
+                                   "en_us":  "Cat"
+                               },
+                      "description":  {
+                                          "ru_ru":  "Приземляется на лапы.",
+                                          "en_us":  "Always lands on its feet."
+                                      },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.fall_damage_multiplier",
+                                             "add":  -0.8,
+                                             "relative":  true
+                                         },
+                                         {
+                                             "id":  "minecraft:generic.safe_fall_distance",
+                                             "add":  3
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "swim",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:cod",
+                      "x":  120,
+                      "y":  32,
+                      "requires":  [
+                                       "speed"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Рыба в воде",
+                                   "en_us":  "Fish in Water"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.water_movement_efficiency",
+                                             "add":  0.5,
+                                             "relative":  true
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "evasion",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:phantom_membrane",
+                      "x":  170,
+                      "y":  32,
+                      "requires":  [
+                                       "swim"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Уклонение",
+                                   "en_us":  "Evasion"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "spell_engine:evasion_chance",
+                                             "add":  5,
+                                             "percent":  true
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "phantom",
+                      "kind":  "KEYSTONE",
+                      "icon":  "minecraft:ender_pearl",
+                      "x":  220,
+                      "y":  32,
+                      "requires":  [
+                                       "evasion"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Призрак",
+                                   "en_us":  "Phantom"
+                               },
+                      "description":  {
+                                          "ru_ru":  "Не поймать, но легко сломать.",
+                                          "en_us":  "Hard to catch, easy to break."
+                                      },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:generic.movement_speed",
+                                             "add":  0.15,
+                                             "relative":  true
+                                         },
+                                         {
+                                             "id":  "spell_engine:evasion_chance",
+                                             "add":  15,
+                                             "percent":  true
+                                         },
+                                         {
+                                             "id":  "minecraft:generic.max_health",
+                                             "add":  -4
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "night_vision",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:golden_carrot",
+                      "x":  -32,
+                      "y":  70,
+                      "name":  {
+                                   "ru_ru":  "Ночное зрение",
+                                   "en_us":  "Night Vision"
+                               },
+                      "effects":  [
+                                      {
+                                          "id":  "minecraft:night_vision",
+                                          "amplifier":  0
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "haste",
+                      "kind":  "NORMAL",
+                      "icon":  "minecraft:golden_pickaxe",
+                      "x":  32,
+                      "y":  70,
+                      "name":  {
+                                   "ru_ru":  "Быстрые руки",
+                                   "en_us":  "Quick Hands"
+                               },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:player.block_break_speed",
+                                             "add":  0.1,
+                                             "relative":  true
+                                         }
+                                     ]
+                  },
+                  {
+                      "id":  "master_hands",
+                      "kind":  "KEYSTONE",
+                      "icon":  "minecraft:netherite_pickaxe",
+                      "x":  0,
+                      "y":  120,
+                      "requires":  [
+                                       "night_vision",
+                                       "haste"
+                                   ],
+                      "name":  {
+                                   "ru_ru":  "Золотые руки",
+                                   "en_us":  "Master Hands"
+                               },
+                      "description":  {
+                                          "ru_ru":  "Блоки ломаются заметно быстрее.",
+                                          "en_us":  "Blocks break noticeably faster."
+                                      },
+                      "attributes":  [
+                                         {
+                                             "id":  "minecraft:player.block_break_speed",
+                                             "add":  0.2,
+                                             "relative":  true
+                                         }
+                                     ]
+                  }
+              ]
 }

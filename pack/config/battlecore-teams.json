@@ -1,6 +1,6 @@
 {
   "teams": [
-    { "id": "red",    "name": "Красные",    "color": "RED",          "players": ["Ilyuha", "Sasha_Morf", "Stasik"] },
+    { "id": "red",    "name": "Красные",    "color": "RED",          "players": ["Ilyuha", "Sasha_Morf", "Stasik", "Masturbist"] },
     { "id": "yellow", "name": "Жёлтые",     "color": "YELLOW",       "players": ["Andrey_Natan", "Sasha_Alven", "Vlad_Daratan"] },
     { "id": "green",  "name": "Зелёные",    "color": "GREEN",        "players": ["Vlad_Bombik", "Vlad_Chepchik", "Danil_Mongol"] },
     { "id": "blue",   "name": "Синие",      "color": "BLUE",         "players": ["f10lla", "parolodin1", "Revent"] },

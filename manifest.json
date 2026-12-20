@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-20.1145",
+    "packVersion":  "2026-12-20.1311",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -1188,14 +1188,14 @@
                   },
                   {
                       "path":  "config/battlecore-teams.json",
-                      "sha1":  "47ef81541509b1bf79104253790903f7d07a72d3",
-                      "size":  937,
+                      "sha1":  "45bfae3d8becea0affa97e7d5b968033bee0be00",
+                      "size":  951,
                       "mode":  "update"
                   },
                   {
                       "path":  "config/battlecore-upgrades.json",
-                      "sha1":  "52ac22032b7c84d5b95883bc9d233f1f5176fc34",
-                      "size":  9536,
+                      "sha1":  "ae7ece7f606de00596f834339d666faae60d6b49",
+                      "size":  33401,
                       "mode":  "update"
                   },
                   {
@@ -1494,7 +1494,7 @@
                   },
                   {
                       "path":  "config/libraryferret_1.properties",
-                      "sha1":  "781a051e8526c7e641c7299ae8301dab4b525b96",
+                      "sha1":  "a5f2c672b13922f3dde2a09b629809dfda76aa67",
                       "size":  193,
                       "mode":  "update"
                   },
@@ -11274,8 +11274,8 @@
                   },
                   {
                       "path":  "config/waila/waila_plugins.json5",
-                      "sha1":  "ef7a627794f4fb107e3d12cc0be996e955c99b03",
-                      "size":  19416,
+                      "sha1":  "9dd4347e76ef5f18ad623b782e8d04d8510bd6c1",
+                      "size":  11909,
                       "mode":  "update"
                   },
                   {
