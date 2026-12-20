@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-19.1710",
+    "packVersion":  "2026-12-20.1104",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -204,12 +204,6 @@
                       "path":  "mods/chat_heads-0.15.7-fabric-1.21.jar",
                       "sha1":  "5f37d428e0cc5ff08ed73a21ee11af0dde4105c2",
                       "size":  86944,
-                      "mode":  "sync"
-                  },
-                  {
-                      "path":  "mods/cinematic_respawn-1.21.1-fabric-1.5.0.jar",
-                      "sha1":  "36a8a0dd524e9a4d359b2f9bc5a2dfe909102871",
-                      "size":  173070,
                       "mode":  "sync"
                   },
                   {
@@ -1249,12 +1243,6 @@
                       "path":  "config/chat_heads.json5",
                       "sha1":  "1fbe7a72d52b51ca9a8a598cf67ed28caa3ed87f",
                       "size":  229,
-                      "mode":  "update"
-                  },
-                  {
-                      "path":  "config/cinematic_respawn.properties",
-                      "sha1":  "fb1137a7ea418c392cd3a3f9019b076f771bbc0b",
-                      "size":  152,
                       "mode":  "update"
                   },
                   {
