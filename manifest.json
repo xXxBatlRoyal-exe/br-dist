@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "packVersion":  "2026-12-20.1131",
+    "packVersion":  "2026-12-20.1145",
     "minecraft":  "1.21.1",
     "fabricLoader":  "0.19.5",
     "managedDirs":  [
@@ -1188,8 +1188,8 @@
                   },
                   {
                       "path":  "config/battlecore-teams.json",
-                      "sha1":  "e120ca8ace7db2ad35928c840ed78c310515608a",
-                      "size":  219,
+                      "sha1":  "47ef81541509b1bf79104253790903f7d07a72d3",
+                      "size":  937,
                       "mode":  "update"
                   },
                   {
@@ -2484,8 +2484,8 @@
                   },
                   {
                       "path":  "config/fancymenu/customization/br_title_screen.txt",
-                      "sha1":  "c37fca1e4b6408ac42a9f0afdefc7e9215b8f17d",
-                      "size":  3559,
+                      "sha1":  "0f7c6a39c4a4bcf74dd0c1ad2e7274351a9cbd2f",
+                      "size":  3082,
                       "mode":  "update"
                   },
                   {

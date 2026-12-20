@@ -1,6 +1,11 @@
 {
   "teams": [
-    { "id": "red",  "name": "Красные", "color": "RED",  "players": ["Masturbist","redwhy_","y3"] },
-    { "id": "blue", "name": "Синие",   "color": "BLUE", "players": ["npc1", "npc2"] }
+    { "id": "red",    "name": "Красные",    "color": "RED",          "players": ["Ilyuha", "Sasha_Morf", "Stasik"] },
+    { "id": "yellow", "name": "Жёлтые",     "color": "YELLOW",       "players": ["Andrey_Natan", "Sasha_Alven", "Vlad_Daratan"] },
+    { "id": "green",  "name": "Зелёные",    "color": "GREEN",        "players": ["Vlad_Bombik", "Vlad_Chepchik", "Danil_Mongol"] },
+    { "id": "blue",   "name": "Синие",      "color": "BLUE",         "players": ["f10lla", "parolodin1", "Revent"] },
+    { "id": "purple", "name": "Фиолетовые", "color": "DARK_PURPLE",  "players": ["Matvey_Shurup", "kayatomarub_4040", "esmo"] },
+    { "id": "aqua",   "name": "Аква",       "color": "AQUA",         "players": ["mccrree", "DJ_Nasral", "Danya_Red"] },
+    { "id": "pink",   "name": "Розовые",    "color": "LIGHT_PURPLE", "players": ["Zombi_Egorr", "Mark", "Ancient_Den"] }
   ]
 }
